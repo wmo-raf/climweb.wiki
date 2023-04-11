@@ -24,3 +24,32 @@ To toggle on commenting mode, click Comments at the top of the edit screen page.
 
 > ---image here---
 
+If there is no pre-existing comment in the field, click the add comment icon to create a new comment. However, if there is an existing comment, clicking either the field button or the comment brings the comment thread into focus. This allows you to add new replies.
+
+> ---image here---
+
+The arrow to the right of the comments icon shows the comment notifications
+panel, where you can enable or disable email notifications for other users' comments on the page.
+
+> ---image here---
+
+## Workflow
+
+If the page is currently in a workflow, then you can see an additional indicator underneath the title showing the current workflow task. Clicking this shows more information about the page's progress through the workflow and any comments left by reviewers.
+
+> ---image here---
+
+If you have permission to perform moderation actions, for example, approval or requesting changes on the current task. In that case, you can see additional options in the action bar at the bottom of the page
+
+## Copy pages
+
+Sometimes, you don't need to create a new page from scratch. For example, you may have several pages that are similar in terms of structure but differ in content. In that case, you can copy an existing page and only change the required parts.
+
+> ---image here---
+
+To copy an existing page, hover over a page in an Explorer page, then click More and select Copy. Selecting Copy from the dropdown takes you to a form where you can enter the title and slug of the copy and also choose its parent page. You then get the option to publish the copy right away and an option to mark the copy as an alias of the original page. Once you have completed the form, click Copy this page.
+
+> ---image here---
+
+Congratulations, you just copied a page. You can now find your copied page on the Explorer page.
+
