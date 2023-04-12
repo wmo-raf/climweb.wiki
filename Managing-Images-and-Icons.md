@@ -1,1 +1,3 @@
-Managing Images and Icons
+## Managing Images
+
+## Managing Icons
