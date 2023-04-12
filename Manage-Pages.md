@@ -18,6 +18,9 @@ On the edit screen, you can find the title of the page you are editing at the to
 
 While on the edit screen, you can perform several actions, such as copying, moving, or deleting a page. To perform any of these actions, click … Actions at the top of the edit screen and select the applicable option from the dropdown.
 
+## Search Engine Optimization
+
+
 ## Create and edit comments
 
 To toggle on commenting mode, click Comments at the top of the edit screen page. Once commenting mode is on, you can create a new comment or reply to a comment by hovering over any commentable field to reveal the add comment icon.
