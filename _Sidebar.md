@@ -1,5 +1,0 @@
-# Sections
-
-[[Home]]
-
-- [[Manage Pages]]
