@@ -71,17 +71,15 @@ def parseFile(path, file):
     endstring = 'WIKIDOC PDFONLY -->'
 
     # reverse loop through all PDFONLY sections
-    start = html.rfind(startstring)
-    end = html.rfind(endstring) + len(endstring)
+    start = html.decode('ascii').rfind(startstring)
+    end = html.decode('ascii').rfind(endstring) + len(endstring)
     while not start == -1 and not end == -1 and start < end:
         # get arary of lines of section - first and last line is to be dropped
         sectionlines = html[start:end].splitlines()
-
         # get name of section (if any) from first line
-        name = (sectionlines[0].replace(startstring, "")).strip()
-
+        name = (sectionlines[0].replace(startstring.encode('ascii'), "".encode('ascii'))).strip()
         # get section without enclosing html comment tags
-        section = substitute("\n".join(sectionlines[1:-1]), file).strip()
+        section = substitute("\n".join([x.decode('ascii') for x in sectionlines[1:-1]]), file).strip()
 
         # generate images from PDFONLY segments
         if (generateImages and name):
@@ -100,11 +98,11 @@ def parseFile(path, file):
             os.unlink("wikidoc_image.html")
 
         # replace section by modified section
-        html = html[:start] + section + html[end:]
-        start = html.rfind(startstring)
-        end = html.rfind(endstring) + len(endstring)
+        html = html[:start] + section.encode('ascii') + html[end:]
+        start = html.rfind(startstring.encode('ascii'))
+        end = html.rfind(endstring.encode('ascii')) + len(endstring)
 
-    return substitute(html, file)
+    return substitute(html.decode('ascii'), file)
 
 
 def extractStartStop(startString, endString, filestr):
@@ -119,6 +117,7 @@ def extractStartStop(startString, endString, filestr):
 def readGlobalWikidocComments(file):
     wikidocConfig = {}
     wkhtmltopdfConfig = []
+    print(file)
 
     try:
         with open(file, "r") as myfile:
@@ -142,12 +141,13 @@ def readGlobalWikidocComments(file):
                 else:
                     wkhtmltopdfConfig.append(stripline)
 
-            if not wikidocConfig.has_key("filename"):
+            if "filename" not in  wikidocConfig:
                 wikidocConfig["filename"] = "wikidoc.pdf"
 
             return (wikidocConfig, wkhtmltopdfConfig)
 
     except Exception as error:
+        print(error)
         print ("Could not read file " + file + " or did not find required wikidoc comments!\n")
         exit()
 
@@ -271,6 +271,7 @@ except OSError:
     print ("Something went wrong calling " + pathWkhtmltopdf + " on " + wikidocConfig["filename"] + ".html")
 
 # Delete all created temp files
+print(tempfiles)
 for tempfile in tempfiles.itervalues():
     if (os.path.isfile(tempfile)):
         os.unlink(tempfile)

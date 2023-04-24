@@ -1,0 +1,1132 @@
+<html>
+ <head>
+  <STYLE type='text/css'>
+	html { font-family: Verdana, Geneva, sans-serif; font-size: 13px; }
+	.covertitle { padding-top: 40%; text-align: right; font-size: 40px; }
+	.generated { font-size: 12px; }
+
+	table { border-collapse: collapse;  margin: 1em auto 1em auto; width: 90%; border: 1px solid #ccc; }
+	tr td:first-child { border-right: 1px solid #ccc; width: 2.5cm !important;  }
+	table tr:first-child { background-color: #ddd; }
+	table td { font-family: Verdana,Geneva,sans-serif; font-size: 8pt; vertical-align: top; padding: 5px; }
+
+	h1 { page-break-before: always; font-size: 26.6px; }
+	h2 { margin-top: 3ex; font-size: 20px; }
+	h3 { margin-top: 3ex; 13.3px}
+
+	.breakbefore { page-break-before: always; }
+	.wiki_only { display: none; }
+  </STYLE>
+ </head>
+ <body>
+<!-- WIKIDOC CONFIG
+--filename documentation.pdf
+--page-size A4
+--margin-top 2cm
+--margin-left 2cm
+--margin-bottom 2cm
+--margin-right 2cm
+--footer-font-name Verdana
+--footer-font-size 6
+--footer-spacing 10
+--footer-right [page]
+WIKIDOC CONFIG -->
+
+<!-- WIKIDOC HTMLHEAD
+<html>
+ <head>
+  <STYLE type='text/css'>
+    html { font-family: Verdana, Geneva, sans-serif; font-size: 13px; }
+    .covertitle { padding-top: 40%; text-align: right; font-size: 40px; }
+    .generated { font-size: 12px; }
+
+    table { border-collapse: collapse;  margin: 1em auto 1em auto; width: 90%; border: 1px solid #ccc; }
+    tr td:first-child { border-right: 1px solid #ccc; width: 2.5cm !important;  }
+    table tr:first-child { background-color: #ddd; }
+    table td { font-family: Verdana,Geneva,sans-serif; font-size: 8pt; vertical-align: top; padding: 5px; }
+
+    h1 { page-break-before: always; font-size: 26.6px; }
+    h2 { margin-top: 3ex; font-size: 20px; }
+    h3 { margin-top: 3ex; 13.3px}
+
+    .breakbefore { page-break-before: always; }
+    .wiki_only { display: none; }
+  </STYLE>
+ </head>
+ <body>
+WIKIDOC HTMLHEAD -->
+
+<!-- WIKIDOC HTMLFOOT
+ </body>
+</html>
+WIKIDOC HTMLFOOT -->
+
+<!-- the following WIKIDOC comments are optional -->
+
+<!-- WIKIDOC COVER
+<div class='covertitle'><b>Example</b> Documentation<br><span class='generated'>generated from github wiki: 25.04.2023</span></div>
+WIKIDOC COVER -->
+
+<!-- WIKIDOC TOCXSL
+<?xml version="1.0" encoding="UTF-8"?>
+<xsl:stylesheet version="2.0"
+                xmlns:xsl="http://www.w3.org/1999/XSL/Transform"
+                xmlns:outline="http://wkhtmltopdf.org/outline"
+                xmlns="http://www.w3.org/1999/xhtml">
+  <xsl:output doctype-public="-//W3C//DTD XHTML 1.0 Strict//EN"
+              doctype-system="http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"
+              indent="yes" />
+  <xsl:template match="outline:outline">
+    <html>
+      <head>
+        <title>Contents</title>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+        <style>
+          h1 {
+            text-align: left;
+            font-size: 26.6px;
+            font-family: verdana;
+          }
+          div {border-bottom: 1px dashed rgb(200,200,200);}
+          span {float: right;}
+          li {list-style: none;}
+          ul {
+            font-size: 13px;
+            font-family: verdana;
+          }
+          ul ul {font-size: 85%; }
+          ul {padding-left: 0em; }
+          ul ul {padding-left: 1em;}
+          a {text-decoration:none; color: black;}
+          ul.toplevel li { margin-bottom: 1em;  }
+          ul.sublevels li { margin-bottom: 0em;  }
+          ul li:last-child { margin-bottom: 1em; }
+        </style>
+      </head>
+      <body>
+        <h1>Contents</h1>
+        <ul class="toplevel"><xsl:apply-templates select="outline:item/outline:item"/></ul>
+      </body>
+    </html>
+  </xsl:template>
+  <xsl:template match="outline:item">
+     <li>
+      <xsl:if test="(@title!='') and (@title!='Contents')">
+        <div>
+          <a>
+            <xsl:if test="@link">
+              <xsl:attribute name="href"><xsl:value-of select="@link"/></xsl:attribute>
+            </xsl:if>
+            <xsl:if test="@backLink">
+              <xsl:attribute name="name"><xsl:value-of select="@backLink"/></xsl:attribute>
+            </xsl:if>
+            <xsl:value-of select="@title" /> 
+          </a>
+          <span> <xsl:value-of select="@page" /> </span>
+        </div>
+      </xsl:if>
+      <ul class="sublevels">
+        <xsl:comment>added to prevent self-closing tags in QtXmlPatterns</xsl:comment>
+        <xsl:apply-templates select="outline:item"/>
+      </ul>
+    </li>
+  </xsl:template>
+</xsl:stylesheet>
+WIKIDOC TOCXSL -->
+
+<!-- end of wikidoc config section -->
+
+<h1>Home</h1>
+
+<h1 id="nmhs-content-management-system-user-guide">NMHS Content
+Management System User Guide</h1>
+<p><img src="images/home/cms_kit.jpg" title="CMS Kit"
+alt="CMS Kit" /></p>
+<h2 id="introduction">Introduction</h2>
+<p>The template Content Management System is available for any NMHS
+wishing to upgrade its website. This initiative was developed as part of
+targeted support for African NMHSs in their digital transformation
+journey. The template was presented to technical experts from NMHSs
+during a <a
+href="https://public.wmo.int/en/resources/meteoworld/building-capacity-africa-achieve-early-warnings-all">training
+in early warning communications</a>.</p>
+<p><img src="images/home/stepwise_approach.jpg"
+title="Stepwise Approach" alt="Stepwise Approach" /></p>
+<p>This new template offers:</p>
+<ul>
+<li>a modern design</li>
+<li>seamless marketing integrations</li>
+<li>a user-friendly CAP editor</li>
+<li>advanced climate data visualization tools for any NMHS seeking to
+upgrade its website.</li>
+</ul>
+<p>It adopts best practices in data visualization and hydro
+meteorological department and climate communications. All components of
+the website are built on free and open-source standards allowing for
+collaboration and contribution.</p>
+<p>The CAP editor is expected to increase the adoption of the Common
+Alerting Protocol in Africa, key to increasing the reach of alerts, and
+their connectivity to broadcast, web and mobile networks. Africa remains
+one of the world's most vulnerable regions to climate change and
+increasing extremes. Increasing the protection of the population through
+improved climate and early warning communications is crucial.</p>
+<h2
+id="considerations-during-the-design--development-phase">Considerations
+during the design &amp; development phase</h2>
+<p>During the design and development phase, fundamental factors were
+taken into consideration to ensure the delivery of a Content Management
+System that would improve the efficiency of management.</p>
+<p><img src="images/home/features.jpg" title="CMS Features"
+alt="CMS Features" /></p>
+<p>It factored in:</p>
+<ul>
+<li>Well defined content structure and pages management,</li>
+<li>User-friendly interface with a modern look and feel</li>
+<li>Great user experience and ease in locating content</li>
+<li>A decentralized CMS architecture was adopted to allow management of
+departmental sections by different user roles and allow for content
+moderation and publishing workflows. <img
+src="images/home/centralization.jpg" title="centralization"
+alt="centralization" /></li>
+</ul>
+<h2 id="delivery-and-support">Delivery and support</h2>
+<p>For a smooth and efficient delivery of the CMS and customization of
+the website template to the NMHS, a step by step process will be
+adopted. The quality and interactivity of the website is first assessed
+followed by approaching and presenting the CMS and integrating feedback.
+Thereafter, willing/potential members for support are identified
+together with a focal point for coordination. The CMS is then installed
+and training on the configuration of CMS and customization of the
+website conducted. Additionally, learning materials, documentations and
+guides are provided alongside follow-up support in troubleshooting</p>
+<p><img src="images/home/support.jpg" title="CMS Support"
+alt="CMS Support" /></p>
+<h2 id="integrations">Integrations</h2>
+<ul>
+<li>Integration with Mailchimp and Mautic email marketing</li>
+<li>Creating forms to collect user registration data</li>
+<li>Saving / Exporting data to spreadsheet</li>
+<li>Integration with Online Meeting Platforms</li>
+<li>Google Translation</li>
+<li>Embedding Multimedia Content - Youtube etc</li>
+<li>Contact Us &amp; Feedback Forms that goes to the correct staff</li>
+<li>Layer manager for upload and geovisualization of raster and vector
+products</li>
+<li>CAP Alert Editor</li>
+<li>Integration with Norwegian Meteorological Institute City Forecasts
+API (yr.no)</li>
+</ul>
+<h2 id="contents">Contents</h2>
+<p>Navigate to any of the pages below for more information or use the
+right sidebar:-</p>
+<ul>
+<li><a
+href="https://github.com/wmo-raf/nmhs-cms/wiki/Configuring-workflows-for-moderation">Configuring
+workflows for moderation</a></li>
+<li><a
+href="https://github.com/wmo-raf/nmhs-cms/wiki/Find-Your-Way-Around">Find
+Your Way Around</a></li>
+<li><a
+href="https://github.com/wmo-raf/nmhs-cms/wiki/Manage-CAP-Alerts">Manage
+CAP Alerts</a></li>
+<li><a
+href="https://github.com/wmo-raf/nmhs-cms/wiki/Manage-City-Forecasts">Manage
+City Forecasts</a></li>
+<li><a
+href="https://github.com/wmo-raf/nmhs-cms/wiki/Manage-Collections">Manage
+Collections</a></li>
+<li><a
+href="https://github.com/wmo-raf/nmhs-cms/wiki/Manage-Documents">Manage
+Documents</a></li>
+<li><a
+href="https://github.com/wmo-raf/nmhs-cms/wiki/Manage-Forms">Manage
+Forms</a></li>
+<li><a
+href="https://github.com/wmo-raf/nmhs-cms/wiki/Manage-Images-and-Icons">Manage
+Images and Icons</a></li>
+<li><a
+href="https://github.com/wmo-raf/nmhs-cms/wiki/Manage-Layers">Manage
+Layers</a></li>
+<li><a
+href="https://github.com/wmo-raf/nmhs-cms/wiki/Manage-Menus">Manage
+Menus</a></li>
+<li><a
+href="https://github.com/wmo-raf/nmhs-cms/wiki/Manage-Pages">Manage
+Pages</a></li>
+<li><a
+href="https://github.com/wmo-raf/nmhs-cms/wiki/Manage-Settings">Manage
+Settings</a></li>
+<li><a
+href="https://github.com/wmo-raf/nmhs-cms/wiki/Manage-Snippets">Manage
+Snippets</a></li>
+<li><a
+href="https://github.com/wmo-raf/nmhs-cms/wiki/Manage-Users-and-Roles">Manage
+Users and Roles</a></li>
+</ul>
+
+<p>Documentation courtesy of <a
+href="https://guide.wagtail.org/en-latest">https://guide.wagtail.org/en-latest</a></p>
+
+<h2 id="about-workflows">About workflows</h2>
+<p>Workflows allow you to configure how moderation works on your site.
+Workflows are sequences of tasks that require approval before
+completion. A completed workflow usually results in the publication of a
+page, depending on your website's settings.</p>
+<p>To access the Workflow interface, go to <strong>Settings &gt;
+Workflows</strong> from the left Sidebar.</p>
+<p><img src="images/workflows/workflow_explorer.png"
+title="Worklow explorer" alt="Worklow explorer" /></p>
+<p>From the Workflow interface, you can see all of the workflows on your
+site and the order of tasks in each. To create a new workflow, click Add
+a workflow from the Workflow interface.</p>
+<p>Furthermore, the Workflow interface shows how many pages each
+workflow covers. If you click the number of pages, you can see a list of
+all the pages a workflow applies to.</p>
+<p><img src="images/workflows/list_workflows.png"
+title="Worklow interface" alt="Worklow interface" /></p>
+<h2 id="edit-workflows">Edit workflows</h2>
+<p>In the Workflow interface, click on the name of a workflow to edit it
+or to assign it to a part of the page tree.</p>
+<p>Click <strong>Add task</strong> under <strong>Add tasks to your
+workflow</strong> to add a task. When adding a task to a workflow, you
+can create a new task or reuse an existing one.</p>
+<p>To change a task in the workflow, hover over the task under
+<strong>Add tasks to your workflow</strong> and select <strong>Choose
+another task</strong> from the pop-up options.</p>
+<p>You can also reorder tasks in a workflow by hovering over a task
+under the <strong>Add tasks to your workflow</strong> and then clicking
+the up and down arrow.</p>
+<p>Under <strong>Assign your workflow to pages</strong>, you can see a
+list of the pages assigned to a workflow. All child pages take the same
+workflow as their parents. So if the root page of your site gets
+assigned to a workflow, it becomes the default workflow. You may remove
+a page from the workflow by clicking <strong>Delete</strong> at the
+right of each entry. Also, you can change the page in an entry to
+another by clicking <strong>Choose another page.</strong></p>
+<p>The action menu at the bottom allows you to save your changes, or
+disable the workflow. Disabling a workflow cancels all pages currently
+in moderation in that workflow, and prevents others from starting it. If
+the workflow was previously disabled, then you get the option to enable
+it in the action menu.</p>
+<p><img src="images/workflows/edit_workflow.png" title="Edit Worklow"
+alt="Edit Worklow" /></p>
+<h2 id="create-and-edit-tasks">Create and edit tasks</h2>
+<p>To create a task, go to Settings &gt; Workflows tasks from the
+Sidebar. This takes you to the Tasks interface, where you can see a list
+of the currently available tasks and which workflows use each task.
+Similar to workflows, you can click the name of an existing task to edit
+it. To add a new task, click Add a task.</p>
+<p><img src="images/workflows/workflow_tasks_explorer.png"
+title="Worklow Explorer" alt="Worklow Explorer" /></p>
+<hr />
+<p><img src="images/workflows/workflow_tasks.png" title="Worklow Tasks"
+alt="Worklow Task" /></p>
+<p>When creating a task, if you have multiple task types available, then
+they are offered to you as options. By default, only group approval
+tasks are available. By creating a group approval task, you are able to
+select one or multiple groups. Members of any of these, as well as
+administrators, will be able to approve or reject moderation for this
+task.</p>
+<p><img src="images/workflows/edit_workflow_task.png"
+title="Edit Worklow Task" alt="Edit Worklow Task" /></p>
+<p>When editing a task, you may find that some fields, such as the name
+field, are uneditable. This is to ensure workflow history remains
+consistent. If you need to change the name of a task, then disable the
+old task, and create a new one with the name you need. Disabling a task
+causes any pages currently in moderation on that task to skip to the
+next task.</p>
+
+<p>This section describes the different pages that you are going to see
+as you navigate around the NMHS Content Management System <a
+href="">Admin interface</a>.</p>
+<h2 id="the-dashboard">The Dashboard</h2>
+<p>The Dashboard is the main hub of the website. From the dashboard, you
+can access all of the content you create in the CMS as well as reports,
+settings, and other content management features.</p>
+<p><img src="images/navigating/dashboard.png" title="Dashboard"
+alt="Dashboard" /></p>
+<blockquote>
+<p>What you see in your Dashboard depends on your user role. Common user
+roles include editors, moderators, composers, approvers, forecasters and
+administrators.</p>
+</blockquote>
+<h2 id="how-to-reach-the-dashboard">How to reach the Dashboard</h2>
+<p>The CMS login button can be found at the top left corner of the
+website.</p>
+<p><img src="images/navigating/access_dashboard.png"
+title="Access Dashboard" alt="Access Dashboard" /></p>
+<p>Logging into the CMS automatically takes you to the Dashboard. If you
+navigate away from the dashboard, you can return to it at any time by
+clicking on the NMHS logo in the top-left section of your screen.</p>
+<p>The following are some of the tools that you can find within the
+Dashboard:</p>
+<h3 id="the-dashboard-panels">The Dashboard Panels</h3>
+<p>The dashboard panels provide you with an overview of the various
+states of your pages.</p>
+<p>The different panels on your dashboard are as follows:</p>
+<p><strong>1. Your pages in a workflow</strong></p>
+<p>The Your pages in a workflow panel shows you any pages in moderation
+that you own or have submitted for moderation yourself. It also shows
+the moderation tasks that are pending and how long the tasks have been
+open.</p>
+<p><strong>2. Awaiting your review</strong></p>
+<p>If your webmaster or web developer gives you permission to perform
+moderation actions, your Wagtail dashboard displays the Awaiting your
+review panel. This panel shows content that's ready for you to
+review.</p>
+<p>From the panel, you can perform the following actions:</p>
+<p>Click the name of a page to edit that page. Use the buttons to move
+the page to the next stage in your workflow by requesting changes to a
+page, approving the page, or approving the page with a comment. Get a
+quick view of the page status by hovering over the indicator circles to
+get more information about the pending task. The indicator circles show
+a tick for a completed task or an empty circle for an incomplete one.
+See how long a page has been waiting for review. Your most recent edits
+The Your most recent edits panel displays the five pages you last
+edited.</p>
+<p>The panel also shows the date that you last edited the pages as well
+as the current status of the pages.</p>
+<p><strong>3. Your locked pages</strong></p>
+<p>The Your locked pages panel shows all of the pages you've locked so
+that only you can edit them. From this panel, you can quickly view the
+date you locked a page. To edit a locked page, click the name.</p>
+<h3 id="the-sidebar">The Sidebar</h3>
+<p>On the left-hand side of the dashboard and throughout the CMS is a
+menu called the Sidebar. You can use the Sidebar to navigate to
+different parts of the CMS.</p>
+<p>The Sidebar helps you quickly access your content as well as CMS
+features and settings. The items on the Sidebar can vary depending on
+what you have access to. These features include Search, Documents,
+Snippets, Forms, Reports, Settings, and Help.</p>
+<blockquote>
+<p>If you want the Sidebar to take up less space, you can click the
+white arrow near the top of the Sidebar to switch it into slim mode and
+give yourself more space for writing.</p>
+</blockquote>
+<h2 id="the-explorer-page">The Explorer Page</h2>
+<p>The Explorer page allows you to view a page&#x2019;s children and perform
+actions on them. On the Explorer page, you can publish and unpublish
+pages. You can also move the pages to other sections, drill down into
+the content tree, or reorder child pages within a parent.</p>
+<p>You can see the name of the page whose Explorer page you are on as a
+heading at the top of the screen. If the page has child pages within it,
+then you can see a list displaying the child pages below the heading.
+Clicking the title of a child page takes you to the edit screen, from
+which you can edit that child page.</p>
+<p>If you hover over a child page, you get an arrow on the right-hand
+side of that child page row. Clicking the arrow displays a further level
+of child pages.</p>
+<p><img src="images/navigating/explorer_page.png" title="Explorer"
+alt="Explorer" /></p>
+<p>Additionally, hovering over a child page displays a checkbox at the
+left-hand side of the child page row. Selecting one or more child pages
+by clicking their checkboxes gives you an action bar at the bottom of
+the Explorer page. Clicking on any of the options in the action bar
+takes you to a confirmation page from which you can confirm the
+action.</p>
+<p><img src="images/navigating/child_pages.png" title="Child pages"
+alt="Child pages" /></p>
+<p>As you drill down through the site, the breadcrumb (the row of pages
+beginning with the home icon) displays the path you have taken. Clicking
+on the page titles in the breadcrumb takes you to the Explorer screen
+for that page.</p>
+<p><img src="images/navigating/breadcrumb.png" title="Breadcrumb"
+alt="Breadcrumb" /></p>
+<p>Clicking on the &#x2026; Actions dropdown shows a list of actions for the
+parent page, like Move, Copy, Delete, Unpublish, and History. Also,
+clicking the Sort menu order option from the dropdown takes you to the
+ordering page.</p>
+<p><img src="images/navigating/actions_page.png" title="Actions"
+alt="Actions" /></p>
+<h2 id="search-the-cms">Search the CMS</h2>
+<p>The search feature is the topmost feature in the Sidebar. You can use
+the search feature to quickly search for content in the CMS.</p>
+<p><img src="images/navigating/search.png" title="Search"
+alt="Search" /></p>
+
+<h2 id="cap-editor-">CAP Editor
+<img style="float: right;" height="30" src="images/cap/caplogo.jpeg" markdown="1"></h2>
+<p>The <strong>Common Alerting Protocol (CAP)</strong> provides an open,
+non-proprietary digital message format for all types of alerts and
+notifications. It does not address any particular application or
+telecommunications method. The CAP format is compatible with emerging
+techniques, such as Web services, as well as existing formats including
+the Specific Area Message Encoding (SAME) used for the United States'
+National Oceanic and Atmospheric Administration (NOAA) Weather Radio and
+the Emergency Alert System (EAS)</p>
+<p>The CAP xml response follows the structure of the schema provided at
+<a
+href="http://docs.oasis-open.org/emergency/cap/v1.2/CAP-v1.2-os.html">http://docs.oasis-open.org/emergency/cap/v1.2/CAP-v1.2-os.html</a></p>
+<h2 id="cap-editor-features">CAP Editor Features</h2>
+<p>The CAP editor tool is a solution that provides a range of
+functionalities to support the NMHS in seamlessly issuing CAP. It has
+been developed with an aim of increasing the adoption of CAP by NMHS in
+Africa. Some of the key features of the tool include:</p>
+<ul>
+<li>Possibility to run as standalone editor or integrate into
+Wagtail-CMS-based website</li>
+<li>Search Engine Optimization support to increase visibility and
+attract targeted traffic to an alert</li>
+<li>Support for Approval Workflow from composer to approver, including
+commenting and email notification support</li>
+<li>Interoperable XML API of Alert List and Detail for integration with
+CAP Aggregators - Live CAP creation and editing preview</li>
+<li>Draw / Upload Polygon Functionality for Alert Area/Areas</li>
+<li>Simple user friendly and mobile friendly CAP alert creation and
+management</li>
+<li>Alert to Alert/Alerts Reference Linkage</li>
+<li>Published python package with version management and changelogs <a
+href="https://github.com/wmo-raf/cap-editor">https://github.com/wmo-raf/cap-editor</a></li>
+<li>Related Setup/Installation and Usage instructions</li>
+</ul>
+<h2 id="creating-a-cap-alert">Creating a CAP Alert</h2>
+<p>With capeditor successfully installed, both the Alert Listing page
+and Alert Detail page will be available on CMS admin interface as child
+page of the home page.</p>
+<pre><code>- AlertList
+   |_ Alert 1
+   |_ Alert 2</code></pre>
+<p>Create an <code>Alert Listing Page</code> by adding it as a child
+page and specifying the title of the page. This page will host a list of
+all alerts created.</p>
+<p><img src="images/cap/cap_listing.png" title="Alert List Page"
+alt="Alert List Page" /></p>
+<p>Create one or more <code>Alert Page</code> by adding it as a child to
+the <code>Alert Listing Page</code>. This page contains detailed
+desription about a CAP Alert that is issued.</p>
+<p><img src="images/cap/create_alert.png" title="Alert Detail Page"
+alt="Alert Detail Page" /></p>
+<p><img src="images/cap/alert_detail.png" title="Alert Detail Page"
+alt="Alert Detail Page" /></p>
+<hr />
+<h2 id="sections-in-the-alert-page-and-corresponding-xml">Sections in
+the Alert Page and corresponding XML</h2>
+<p>The overall Document Object Model of an alert is as below:</p>
+<p><img src="images/cap/dom.jpg" title="CAP Document Object Model"
+alt="Alert DOM" /></p>
+<h3 id="a-alert-identification">A. Alert Identification</h3>
+<p>This is the root section of CAP corresponds to:</p>
+<div class="sourceCode" id="cb2"><pre
+class="sourceCode xml"><code class="sourceCode xml"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">alert</span>&gt;</span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">&lt;!-- ... --&gt;</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a>&lt;/<span class="kw">alert</span>&gt;</span></code></pre></div>
+<p>It contains the <strong>Message ID (identifier), Sender ID(sender),
+Sent Dat/Time (sent), Message Status (status), Message Type (msgType),
+Scope (scope), Restriction (restriction), Addresses (addresses), Note
+(note), Reference IDs (references) and Incident ids
+(incidents)</strong>.</p>
+<p><em><strong>NOTE:</strong></em> Some fields are visible based on
+selection of different parameters.</p>
+<p><img src="images/cap/alert_id.png"
+title="Alert Identification section" alt="Alert Identification" /></p>
+<h3 id="b-alert-info">B. Alert Info</h3>
+<p>This is an optional child section of the Alert Identification Section
+i.e</p>
+<div class="sourceCode" id="cb3"><pre
+class="sourceCode xml"><code class="sourceCode xml"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">alert</span>&gt;</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">&lt;!-- ... --&gt;</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>    &lt;<span class="kw">info</span>&gt;&lt;/<span class="kw">info</span>&gt;</span>
+<span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>    &lt;<span class="kw">info</span>&gt;&lt;/<span class="kw">info</span>&gt;</span>
+<span id="cb3-5"><a href="#cb3-5" aria-hidden="true" tabindex="-1"></a>&lt;/<span class="kw">alert</span>&gt;</span></code></pre></div>
+<p>Multiple instances of this section are allowed. It contains the
+<strong>Langauge (langauge), Event Category/Categories (category), Event
+Type (event), Response Type/Types (responseType), Urgency (urgency),
+Severity (severity), Certainty (certainty), Audience (audience), Event
+Code/Codes (eventCode), Effective Date/Time (effective), Onset Date/Time
+(onset), Expiration Date/Time (expires), Sender Name (senderName),
+Headline (headline), Event description (description), Instructions
+(instruction), Information URL (web), Contact Info (contact) and
+Parameter/Parameters (parameter)</strong>.</p>
+<h3 id="c-alert-area">C. Alert Area</h3>
+<p>This is an optional child section of the Alert Info Section i.e</p>
+<div class="sourceCode" id="cb4"><pre
+class="sourceCode xml"><code class="sourceCode xml"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">alert</span>&gt;</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">&lt;!-- ... --&gt;</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    &lt;<span class="kw">info</span>&gt;</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>        &lt;<span class="kw">area</span>&gt;&lt;/<span class="kw">area</span>&gt;</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>        &lt;<span class="kw">area</span>&gt;&lt;/<span class="kw">area</span>&gt;</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>    &lt;/<span class="kw">info</span>&gt;</span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>    &lt;<span class="kw">info</span>&gt;</span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>        &lt;<span class="kw">area</span>&gt;&lt;/<span class="kw">area</span>&gt;</span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>    &lt;/<span class="kw">info</span>&gt;</span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>&lt;/<span class="kw">alert</span>&gt;</span></code></pre></div>
+<p>Multiple instances of this section are allowed. It contains the
+<strong>Area Description (areaDesc), Area Polygon/Polygons (polygon),
+Area Circle/Circles (circle), Area Geocode/Geocodes (geocode), Altitude
+(altitude), Ceiling (ceiling)</strong>.</p>
+<p><img src="images/cap/alert_area.png" title="Alert Area section"
+alt="Alert Area" /></p>
+<h3 id="d-alert-resource">D. Alert Resource</h3>
+<p>This is an optional child section of the Alert Info Section i.e</p>
+<div class="sourceCode" id="cb5"><pre
+class="sourceCode xml"><code class="sourceCode xml"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>&lt;<span class="kw">alert</span>&gt;</span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>    <span class="co">&lt;!-- ... --&gt;</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a>    &lt;<span class="kw">info</span>&gt;</span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>        &lt;<span class="kw">resource</span>&gt;&lt;<span class="kw">resource</span>&gt;</span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a>        &lt;<span class="kw">resource</span>&gt;&lt;<span class="kw">resource</span>&gt;</span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a>        &lt;<span class="kw">area</span>&gt;&lt;/<span class="kw">area</span>&gt;</span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a>        &lt;<span class="kw">area</span>&gt;&lt;/<span class="kw">area</span>&gt;</span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>    &lt;/<span class="kw">info</span>&gt;</span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>    &lt;<span class="kw">info</span>&gt;</span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>        &lt;<span class="kw">resource</span>&gt;&lt;<span class="kw">resource</span>&gt;</span>
+<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>        &lt;<span class="kw">area</span>&gt;&lt;/<span class="kw">area</span>&gt;</span>
+<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a>    &lt;/<span class="kw">info</span>&gt;</span>
+<span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a>&lt;/<span class="kw">alert</span>&gt;</span></code></pre></div>
+<p><img src="images/cap/alert_resource.png"
+title="Alert Resource section" alt="Alert Resource" /></p>
+<p>Multiple instances of this section are allowed. It contains the
+<strong>Description (resourceDesc), MIME Type (mimeType), File Size
+(size), URI (uri), Dereferenced URI (derefUri) and Digest
+(digest)</strong></p>
+
+<p><img src="images/city_forecasts/preview_home.png"
+title="Preview Home" alt="Preview Home" /></p>
+<p>City forecasts displayed on the homepage, and forecasts page can be
+added through the CMS in two ways:</p>
+<ol type="1">
+<li>Manually adding daily forecasts</li>
+<li>Fetching city forecasts from an external source i.e YR Meteo
+Norway's location forecast API <a
+href="https://developer.yr.no/featured-products/forecast/">https://developer.yr.no/featured-products/forecast/</a></li>
+</ol>
+<h2 id="manually-adding-forecasts">Manually Adding Forecasts</h2>
+<p>The city forecast explorer menu can be accessed on the left
+sidebar.</p>
+<p><img src="images/city_forecasts/forecast_explorer.png"
+title="Forecast explorer" alt="Forecast explorer" /></p>
+<p>Here you have the ability to:</p>
+<ul>
+<li>Add/Edit/Delete a city (city name and location)</li>
+</ul>
+<p><img src="images/city_forecasts/add_city.png" title="Add city"
+alt="Add city" /></p>
+<ul>
+<li>Add/Edit/Delete a weather condition (condition name, icon and
+description). Please refer to YR Weather symbols documentation for
+guidance on icons and naming convention. <a
+href="https://api.met.no/weatherapi/weathericon/2.0/documentation">https://api.met.no/weatherapi/weathericon/2.0/documentation</a></li>
+</ul>
+<p><img src="images/city_forecasts/add_condition.png"
+title="Add condition" alt="Add condition" /></p>
+<ul>
+<li>Add/Edit a forecast. Optionally, you can download the table as CSV,
+edit it offline and paste the values to the online table and submit.
+Ensure to fix all validation error raised before submitting.</li>
+</ul>
+<p><img src="images/city_forecasts/add_forecast.png"
+title="Add forecast" alt="Add forecast" /></p>
+<ul>
+<li>Query historical forecasts. By selecting query forecasts on the top
+left dropdown, it is possible to retrieve past forecasts and download by
+city and date range. This could also provides a quick shortcut for
+creating a future forecasts.</li>
+</ul>
+<p><img src="images/city_forecasts/query_forecasts.png"
+title="Query forecast" alt="Query forecast" /></p>
+<blockquote>
+<p>Creating a forecast for an already existing date will overwrite the
+values in the database hence can be used a technique of updating
+existing records.</p>
+</blockquote>
+<h2 id="fetching-from-an-external-source">Fetching from an external
+source</h2>
+<p>To enable automated fetching of city forecasts from an external
+source i.e YR Meteo Norway's location forecast API <a
+href="https://developer.yr.no/featured-products/forecast/">https://developer.yr.no/featured-products/forecast/</a>,
+this option needs to be set to true.</p>
+<p>The forecast will be fetched every three hours and get updated
+accordingly.</p>
+
+<p>You can control access to specific sets of images and documents by
+setting up collections. By default, all images and documents belong to
+the root collection, but users with appropriate permissions can create
+new collections from the Collections interface. Go to Settings &gt;
+Collections from the Wagtail Sidebar to access the Collections
+interface.</p>
+<p><img src="images/collections/collections_explorer.png"
+title="Collections Explorer" alt="Collections Explorer" /></p>
+<hr />
+<p><img src="images/collections/collections.png" title="Collections"
+alt="Collections" /></p>
+<h2 id="add-a-collection">Add a collection</h2>
+<p>To create a collection, click <strong>Add a collection</strong> from
+the Collections interface. Then enter a name in the
+<strong>Name</strong> field and select a parent. Click
+<strong>Create</strong> to complete the creation process.</p>
+<p><img src="images/collections/add_collection.png"
+title="Add Collections" alt="Add Collections" /></p>
+<h2 id="add-images-or-documents-to-a-collection">Add images or documents
+to a collection</h2>
+<p>To add images to a collection, click Images from the Wagtail sidebar
+and select a collection from the Collections dropdown. Then click Add an
+image and follow the instructions on the screen.</p>
+<p><img src="images/collections/image_to_collection.png"
+title="Image to Collections" alt="Image to Collections" /></p>
+<p>The process of adding documents to a collection is similar to that of
+images. Click Documents from the Sidebar and select a collection from
+the Collections dropdown. Then click Add a document and follow the
+instructions on the screen.</p>
+<p>It's possible to add an image or document to a collection while
+editing them. To do this, click Images or Documents from the Sidebar and
+select the image or document you want to add to a collection by clicking
+it. Then choose a collection from the Collection dropdown in the edit
+screen.</p>
+<p><img src="images/collections/image_to_collection2.png"
+title="Image to Collections" alt="Image to Collections" /></p>
+<p>You can also select a collection as part of uploading multiple images
+or documents.</p>
+<h2 id="privacy-settings">Privacy settings</h2>
+<p>To set permissions to determine who is able to view documents within
+a collection, go to <strong>Settings &gt; Collections</strong> and
+select a collection. Then click <strong>Privacy</strong> preceding the
+collection name.</p>
+<p><img src="images/collections/collection_privacy.png"
+title="Collection Privacy" alt="Collection Privacy" /></p>
+<p>Clicking Privacy gives you a pop-up modal from which you can select
+the level of privacy for the collection.</p>
+<p><img src="images/collections/collection_privacy_options.png"
+title="Collection Privacy Options"
+alt="Collection Privacy Options" /></p>
+<p>The permissions set on a collection apply to that collection and all
+collections below it in the hierarchy. Therefore, if you make the root
+collection private, all documents on the site become private.
+Permissions set in other collections only apply to those
+collections.</p>
+<blockquote>
+<p>Privacy settings added to a collection are only enforced for
+documents within the collection. Privacy settings do not apply to
+images.</p>
+</blockquote>
+
+<p>You can manage documents such as PDF files from the Documents
+interface. To access the Documents interface, click Documents in the
+Sidebar. This interface allows you to add documents to and remove
+documents from the Admin interface.</p>
+<p><img src="images/documents/manage_documents.png"
+title="Manage Documents" alt="Manage Documents" /></p>
+<p>Add documents by clicking Add documents at the top right of the
+documents interface. Search for previously added documents by entering
+the title of the document in the search bar. The results automatically
+update as you type. You can also filter the results by Collection by
+selecting a collection from the Collection dropdown preceding the
+documents list.</p>
+<p><img src="images/documents/select_documents.png"
+title="Select Documents" alt="Select Documents" /></p>
+<p>Select multiple documents by clicking the checkbox on the left side
+of each document, then use the bulk actions bar at the bottom to perform
+an action on all selected documents.</p>
+<p>If you want to edit a document, click the title of the document.
+Doing this takes you to the edit screen.</p>
+<p><img src="images/documents/edit_document.png" title="Edit Documents"
+alt="Edit Documents" /></p>
+<p>When editing a document, you can replace the file associated with
+that document record. This means you can update documents without having
+to update the pages they're on. Changing the file changes it on all
+pages that use the document. You can also change the collection of the
+document by clicking on the Collection dropdown on the edit page and
+selecting a new collection of your choice. Add or remove tags using the
+Tags field on the edit screen. Once you are done editing a document,
+save your edits by clicking Save at the bottom of the edit screen.</p>
+<p>To completely delete a document and its record, select the document
+by clicking the checkbox at the left-hand side of the document record
+row in the Documents interface. Then click Delete from the action bar
+displayed at the bottom of the Documents interface.</p>
+<p><img src="images/documents/delete_document.png"
+title="Delete Documents" alt="Delete Documents" /></p>
+<p>You can also delete a document and its record from the edit screen
+when editing a document by clicking Delete document at the bottom of the
+edit screen.</p>
+<blockquote>
+<p>Deleted documents cannot be recovered.</p>
+</blockquote>
+
+<p>Managing Forms</p>
+
+<h2 id="add-edit-and-remove-images">Add, edit, and remove images</h2>
+<p>If you want to edit, add, or remove images from the Admin interface
+outside of the individual pages, you can do so from the Images
+interface. To access the Images interface, click Images in the
+Sidebar.</p>
+<p><img src="images/icons_and_images/manage_images.png"
+title="Manage Images" alt="Manage Images" /></p>
+<p>It is possible to select multiple images from the Images interface at
+once. To do this, select the checkbox on the top left of each image
+block, then use the bulk actions bar at the bottom to perform an action
+on all selected images.</p>
+<p><img src="images/icons_and_images/select_images.png"
+title="Select Images" alt="Select Images" /></p>
+<p>Also, the CMS allows you to edit the data associated with an image by
+clicking on the image to access its edit screen. Image data includes the
+title, the file, the collection associated with it, the associated tags,
+and the focal area.</p>
+<p>Changing the image file when editing an image updates the image
+without updating the pages on which it appears.</p>
+<p><img src="images/icons_and_images/edit_image.png" title="Edit Images"
+alt="Edit Images" /></p>
+<blockquote>
+<p>Changing the file will change it on all pages that use the image.</p>
+</blockquote>
+<h2 id="set-the-focal-area-of-an-image">Set the focal area of an
+image</h2>
+<p>The Images interface allows you to set a focal area, which can affect
+how your image displays to visitors on the front end. If you crop your
+images in some way to make them fit into a specific shape, then the
+focal area defines the centre point from which you crop the images.</p>
+<p>You can set the focal area of an image by clicking the image to
+access its edit screen. Then drag a marquee around the most significant
+element of the image, and then click Save to save it. Once you set the
+focal area of an image and save it, you can see the most significant
+element of the image on the front end.</p>
+<p>To remove the focal area, click Remove focal area in the edit
+screen.</p>
+<h2 id="add-edit-and-remove-svg-icons">Add, edit, and remove SVG
+icons</h2>
+<p>If you want to edit, add, or remove SVG icons from the Admin
+interface outside of the individual pages, you can do so from the SVG
+Icons interface. To access the SVG Icons interface, click Images in the
+Sidebar.</p>
+<p>Managing SVG Icons uses the same process as managing images.</p>
+<p><img src="images/icons_and_images/manage_icons.png"
+title="Manage Icons" alt="Manage Icons" /></p>
+
+<h2 id="wms-sources">WMS Sources</h2>
+<h2 id="file-sources">File sources</h2>
+
+<h2 id="managing-top-navigation">Managing Top Navigation</h2>
+<p><img src="images/menus/top_nav_preview.png" title="Top Navbar"
+alt="Top Navbar" /></p>
+<p>The menu items of the top navigation of the website can be
+added/edited or removed. to access the menu configurations in the CMS,
+click on the settings and main menu on the left sidebar.</p>
+<p><img src="images/menus/top_nav_explorer.png" title="Top Navbar"
+alt="Top Navbar" /></p>
+<p>Depending on whether a child page allows for sub menu items or not
+the navbar dropdown will be displayed. Each menu item takes in a:</p>
+<ul>
+<li>link to an internal page / link to a custom URL</li>
+<li>Option to append a value to the url</li>
+<li>The link display text</li>
+<li>Handle (Use this field to optionally specify an additional value for
+each menu item, which you can then reference in custom menu
+templates.)</li>
+<li>Submenu visibility option</li>
+</ul>
+<p><img src="images/menus/manage_menu_items.png"
+title="Manage Menu Items" alt="Manage Menu Items" /></p>
+<h2 id="managing-footer-navigation">Managing Footer Navigation</h2>
+<p><img src="images/menus/footer_preview.png" title="Footer"
+alt="Footer" /></p>
+<p>Similarly, to configure the footer, select settings on the left
+sidebar and select flat menus instead.</p>
+<p><img src="images/menus/footer_explorer.png" title="Footer"
+alt="Footer" /></p>
+<p>Edit footer menu and add menu items. You can group pages by giving
+them the same handler name. For example, weekly forecast and monthly
+forecasts can be grouped in 'Products' handler.</p>
+<p><img src="images/menus/edit_footer.png" title="Edit Footer"
+alt="Edit Footer" /></p>
+
+<h2 id="creating-new-pages">Creating new pages</h2>
+<p>To create a new page, click &#x2026; Actions and select the Add child page
+option. This creates a child page of the section you are currently in.
+In this case, a child page of the Breads page.</p>
+<p><img src="images/pages/create_page.png" title="Creating pages"
+alt="Creating pages" /></p>
+<h2 id="edit-existing-pages">Edit Existing pages</h2>
+<p>You can access an existing page's edit screen in three ways.</p>
+<ul>
+<li>First, by clicking &#x2026; <strong>Actions</strong> and then select the
+Edit option from the dropdown.</li>
+<li>Second, by clicking the page's title if you are accessing the page
+from its <strong>parent's Explorer page</strong> or in search
+results.</li>
+<li>Last, if you are accessing the page from the Explorer page of its
+parent, you can <strong>hover over the page</strong> and then click
+Edit.</li>
+</ul>
+<p>On the edit screen, you can find the title of the page you are
+editing at the top of the page. If the page is already published, then
+you can find a link to the live version of the page at the top right of
+the page. To change the title of the page, click the title field and
+enter a new title.</p>
+<p><img src="images/pages/edit_page.png" title="Edit pages"
+alt="Edit pages" /></p>
+<p>While on the edit screen, you can perform several actions, such as
+copying, moving, or deleting a page. To perform any of these actions,
+click &#x2026; Actions at the top of the edit screen and select the applicable
+option from the dropdown.</p>
+<h2 id="search-engine-optimization">Search Engine Optimization</h2>
+<p>To promote your page for search engine optimization, using the
+promote tab set the title tag and meta description. This will ecnourage
+web crawlers to correctly index your page and rank it higher in search
+results for related topics. Under the promote tab, the slug is created
+automatically from the page's initial title</p>
+<p><img src="images/pages/seo.png" title="Search Engine Optimization"
+alt="Search Engine Optimization" /></p>
+<h2 id="create-and-edit-comments">Create and edit comments</h2>
+<p>To toggle on commenting mode, click Comments at the top of the edit
+screen page. Once commenting mode is on, you can create a new comment or
+reply to a comment by hovering over any commentable field to reveal the
+add comment icon.</p>
+<p><img src="images/pages/add_comment.png" title="Add comment"
+alt="Add comment" /></p>
+<p>If there is no pre-existing comment in the field, click the add
+comment icon to create a new comment. However, if there is an existing
+comment, clicking either the field button or the comment brings the
+comment thread into focus. This allows you to add new replies.</p>
+<p><img src="images/pages/save_comment.png" title="Add comment"
+alt="Add comment" /></p>
+<p>The arrow to the right of the comments icon shows the comment
+notifications panel, where you can enable or disable email notifications
+for other users' comments on the page.</p>
+<p><img src="images/pages/reveal_comment.png" title="Reveal comment"
+alt="Reveal comment" /></p>
+<blockquote>
+<p>Note: You will always receive email notifications for threads you are
+part of, unless you opt out of all comment notifications in your account
+settings. All participants in a thread will receive email notifications
+for new replies, even if they no longer have permission to edit the
+page.</p>
+</blockquote>
+<h2 id="manage-page-history">Manage Page History</h2>
+<p>it is possible to retrieve a version of the content you previously
+saved as a draft or published. You can do this by hovering over a page
+on the Explorer page and clicking More from the resulting dropdown
+options. Alternatively, you can access the page history screen by
+clicking the History icon in the top-right corner when editing a
+page.</p>
+<p><img src="images/pages/page_history.png" title="Access Page History"
+alt="Acess Page History" /></p>
+<p>On the page's history screen, you can see all the actions previously
+done on that particular page and the users that carried out the actions.
+Also, you can see the date or time that the action occurred.</p>
+<p>You can also search for specific versions of your content on the page
+history screen by applying a filter.</p>
+<p><img src="images/pages/view_page_history.png"
+title="View Page History" alt="View History" /></p>
+<p>If you want to compare different draft versions, hover over the draft
+and click Compare with previous version or Compare with current
+version.</p>
+<p>To replace the current version of the draft with a previous version,
+hover over the preferred version of your draft on the page history
+screen and click Review this version. Then click Replace current version
+located at the bottom of the screen. This action appears as a Revert
+action on the page history screen and you can always go back to review
+it.</p>
+<p><img src="images/pages/review_page_version.png"
+title="Review Page Version" alt="Review Page Version" /></p>
+<h2 id="workflow">Workflow</h2>
+<p>If the page is currently in a workflow, then you can see an
+additional indicator underneath the title showing the current workflow
+task. Clicking this shows more information about the page's progress
+through the workflow and any comments left by reviewers.</p>
+<p>If you have permission to perform moderation actions, for example,
+approval or requesting changes on the current task. In that case, you
+can see additional options in the action bar at the bottom of the
+page</p>
+<h2 id="copy-pages">Copy pages</h2>
+<p>Sometimes, you don't need to create a new page from scratch. For
+example, you may have several pages that are similar in terms of
+structure but differ in content. In that case, you can copy an existing
+page and only change the required parts.</p>
+<p><img src="images/pages/copy_page.png" title="Copy Page"
+alt="Copy Page" /></p>
+<p>To copy an existing page, hover over a page in an Explorer page, then
+click More and select Copy. Selecting Copy from the dropdown takes you
+to a form where you can enter the title and slug of the copy and also
+choose its parent page. You then get the option to publish the copy
+right away and an option to mark the copy as an alias of the original
+page. Once you have completed the form, click Copy this page.</p>
+<p><img src="images/pages/copy_page_2.png" title="Copy Page"
+alt="Copy Page" /></p>
+<p>Congratulations, you just copied a page. You can now find your copied
+page on the Explorer page.</p>
+<h2 id="alias-pages">Alias pages</h2>
+<p>When copying a page, you have the option to mark it as an alias. The
+content of an aliased page always stays in sync with the original.</p>
+<p>This is useful when you want a page to be available in multiple
+places. For example, if you have a page about Publications as a child
+page of Home, and you want to make the Publications page available in
+the Pastries section.</p>
+<p>Creating an alias for an existing page is similar to creating a copy.
+Hover over a page in the Explorer page, click More, and then select
+Copy. Selecting Copy takes you to the copy page form. On the copy page
+form, choose another page as the parent page by clicking Choose another
+page.</p>
+<p><img src="images/pages/copy_page_2.png" title="Copy Page"
+alt="Copy Page" /></p>
+<p>Then, click the Alias checkbox and click Copy this page to complete
+the aliasing.</p>
+<p><img src="images/pages/alias_page.png" title="Alias Page"
+alt="Alias Page" /></p>
+<p>Congratulations, you just aliased a page. You can now find your
+aliased page on the Explorer page of the parent page.</p>
+<p>If you try to edit the aliased page, you get a notification that it's
+an alias of another page. To edit an aliased page, you have two
+options:</p>
+<ul>
+<li>Edit the original page. This option changes both the original page
+and the aliased page.</li>
+<li>Convert the alias page to an ordinary page, which is a copy of the
+original. If you choose this option, you must make manual changes to the
+alias page in order for it to be in sync with the original page.</li>
+</ul>
+
+<p>All settings can be found at the settings menu on the left side-bar.
+<em>Scroll down if settings menu is not visible</em>.</p>
+<p><img src="images/settings/settings_explorer.png"
+title="Settings explorer" alt="Settings explorer" /></p>
+<p>This section covers:</p>
+<ul>
+<li>Managing Organisation Settings</li>
+<li>Managing Themes</li>
+<li>Managing Integrations</li>
+<li>Managing Languages</li>
+<li>Managing Measurement Units</li>
+</ul>
+<h2 id="managing-organisation-settings">Managing Organisation
+Settings</h2>
+<p>Organisation settings include the logo, country, address, contact
+information and social media address (Twitter, Facebook, Youtube and
+Instagram)</p>
+<p><img src="images/settings/settings_explorer.png"
+title="Organisation settings" alt="Organisation settings" /></p>
+<h2 id="managing-themes">Managing Themes</h2>
+<p>The CMS allows you to create/edit/delete a theme. You can also set a
+default theme which will be applied to all pages of the website.</p>
+<p><img src="images/settings/themes.png" title="Themes"
+alt="Themes" /></p>
+<p>The theme configurations include theme name, theme colors, borders
+and shadows.</p>
+<p><img src="images/settings/theme_detail.png" title="Theme Detail"
+alt="Theme Detail" /></p>
+<h2 id="managing-integrations">Managing Integrations</h2>
+<p>The CMS supports integrations with 3rd party softwares including
+Recaptcha, YouTube API, Mailchimp, Mautic, Zoom and Google
+analytics.</p>
+<p><img src="images/settings/integrations.png" title="Integrations"
+alt="Integrations" /></p>
+<h2 id="managing-languages">Managing Languages</h2>
+<p>Multiple languages can be configured inorder to allow translation of
+the website by users to their prefered language. A language prefix and
+name is required and default state to specify the primary language the
+website is published in.</p>
+<p><img src="images/settings/languages.png" title="Languages"
+alt="Languages" /></p>
+<h2 id="managing-measurement-units">Managing Measurement Units</h2>
+<p>Measurement units are useful in the recording of city forecasts.
+Currently available weather elements and their units are temperature and
+wind.</p>
+<p><img src="images/settings/units.png" title="Units" alt="Units" /></p>
+
+<h2 id="using-snippets">Using Snippets</h2>
+<p>Snippets allow you to create elements on a website once and reuse
+them in multiple places. You only have to change something in a snippet
+once, and the changes appear in all occurrences.</p>
+<p>The use of snippets varies between websites. Wagtail developers use
+snippets for the following purposes:</p>
+<p>For blog post authors. As a result, you can add them to multiple
+pages and manage them from one place. For adverts. This way, you can
+apply them site-wide or on individual pages. To manage links in a global
+area of the site. For example, in the footer. For calls to action, such
+as newsletter sign-up blocks, that may be consistent across many
+different pages.</p>
+<h2 id="the-snippets-menu">The Snippets Menu</h2>
+<p>You can access the snippets by clicking <strong>Snippets</strong> in
+the Sidebar. Clicking <strong>Snippets</strong> takes you to the
+Snippets interface. To add, edit, or delete a snippet, click the snippet
+type that interests you. Clicking the snippet type takes you to the edit
+screen, from which you can add, edit, or delete a snippet. Hovering over
+an individual snippet displays the options to edit or delete that
+snippet. To add a new snippet to the snippet type, click <strong>Add
+(snippet type)</strong>.</p>
+<p><img src="images/snippets/snippet_explorer.png"
+title="Snippet Explorer" alt="Snippet Explorer" /></p>
+<blockquote>
+<p>Editing a snippet changes it on all of the pages on which it appears.
+In the top-right corner of the Snippet edit screen, you can see a label
+saying how many times you have used the snippet. Clicking this label
+displays a listing of all of these pages.</p>
+</blockquote>
+<h2 id="add-snippets-while-editing-a-page">Add snippets while editing a
+page</h2>
+<p>Open the Snippets interface in a new tab while editing the page by
+pressing Ctrl+click in Windows or cmd+click in macOS. You can also open
+a new tab by right-clicking it and then selecting the Open in new tab
+option. Add the new snippet from this new tab as you normally would.
+Then return to your existing tab and reopen the Snippet chooser window
+by clicking Snippets from the Sidebar.</p>
+<p>Congratulation, you can now see your new snippet, even though you
+didn&#x2019;t leave the edit page.</p>
+<blockquote>
+<p>Even though this is possible, it is advisable to save your page as a
+draft as often as possible. This prevents you from accidentally exiting
+the edit page and losing your changes.</p>
+</blockquote>
+
+<h2 id="manage-users">Manage Users</h2>
+<p>The CMS allows several users to manage content in the admin
+interface. These users have roles, which determine the access rights
+they can exercise.</p>
+<p>By default, there are 5 roles:</p>
+<ul>
+<li><strong>Administrator</strong> - This role has complete control over
+the CMS and can perform tasks such as managing user accounts, creating
+and deleting pages, and modifying site settings.</li>
+<li><strong>Moderator</strong> - A moderator has the next level of
+access after an administrator. A moderator has access to creating drafts
+and publishing them.</li>
+<li><strong>Editor</strong> - This role has the ability to create and
+edit content on the website. They can add and remove pages, modify
+existing content, and publish new content.</li>
+<li><strong>Forecaster</strong> - This role provides accurate and timely
+weather forecasts for the region or area that the website serves.</li>
+<li><strong>CAP Composer</strong> - role are authorized to view and
+create draft CAP alerts, but not to approve nor to publish final CAP
+alerts;</li>
+<li><strong>CAP Approver</strong> - role are authorized to view and
+create draft CAP alerts, and approve and publish CAP final alerts</li>
+</ul>
+<h3 id="administrator">Administrator</h3>
+<p>An administrator has the highest level of access to the admin
+interface, and are able to perform all actions in the Admin interface. A
+common task of an administrator is to add, modify, or remove user
+profiles. As an administrator, you can add, modify, and remove users via
+the Users interface. To access the Users interface, go to Settings &gt;
+Users from the Wagtail Sidebar.</p>
+<p>In the Users interface, you can see all of your users, their
+usernames, roles, and status. The status of a user can either be active
+or inactive. You can sort this listing either by Name or Username.</p>
+<p><img src="images/users_and_roles/manage_users.png"
+title="Manage Users" alt="Manage Users" /></p>
+<p>You can add a new user, using the 'add a user' button at the top
+right and assign them an email, username, first name, last name,
+password and role. Once the CMS user logs in to their account they will
+be able to edit this information to their preference.</p>
+<p><img src="images/users_and_roles/add_user.png" title="Add Users"
+alt="Add Users" /></p>
+<p>Select multiple users by checking the checkbox to the left of each
+user row, then use the bulk action bar at the bottom to perform an
+action on all selected users.</p>
+<p><img src="images/users_and_roles/select_users.png"
+title="Select Users" alt="Select Users" /></p>
+<p>Clicking on a user&#x2019;s name opens their profile in an edit screen. From
+here, you can then edit that user's details. It is also possible to
+change users&#x2019; passwords from their edit screen, but it is worth
+encouraging your users to use the Forgotten password link on the login
+screen instead. This should save you some time!</p>
+<h2 id="managing-roles">Managing Roles</h2>
+<p>To manage (add, edit, delete) roles, select from settings, groups as
+below. Each group corresponds to a role with permissions.</p>
+<p><img src="images/users_and_roles/manage_roles.png"
+title="Manage Roles" alt="Manage Roles" /></p>
+<p><img src="images/users_and_roles/list_roles.png" title="List Roles"
+alt="List Roles" /></p>
+<p>To edit a role and assign different permissions, click on the group.
+This will navigate to a seperate page where you can manage the
+permissions of the role.</p>
+<p><img src="images/users_and_roles/edit_role.png" title="Edit Roles"
+alt="Edit Roles" /></p>
+
+</body>
+</html>

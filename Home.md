@@ -114,6 +114,9 @@ WIKIDOC COVER -->
 WIKIDOC TOCXSL -->
 
 <!-- end of wikidoc config section -->
+<!-- WIKIDOC PDFONLY
+<h1>###_WIKIDOC_TITLE_###</h1>
+WIKIDOC PDFONLY -->
 
 
 # NMHS Content Management System User Guide
