@@ -18,6 +18,10 @@ In the Users interface, you can see all of your users, their usernames, roles, a
 
 ![Manage Users](images/users_and_roles/manage_users.png "Manage Users")
 
+You can add a new user, using the 'add a user' button at the top right and assign them an email, username, first name, last name, password and role. Once the CMS user logs in to their account they will be able to edit this information to their preference.
+
+![Add Users](images/users_and_roles/add_user.png "Add Users")
+
 Select multiple users by checking the checkbox to the left of each user row, then use the bulk action bar at the bottom to perform an action on all selected users.
 
 ![Select Users](images/users_and_roles/select_users.png "Select Users")
