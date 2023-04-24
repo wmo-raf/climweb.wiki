@@ -1,4 +1,4 @@
-## CAP Editor <img style="float: right;" height="40" src="images/logo/caplogo.jpeg" markdown="1"> 
+## CAP Editor <img style="float: right;" height="40" src="images/cap/caplogo.jpeg" markdown="1"> 
 
 The **Common Alerting Protocol (CAP)** provides an open, non-proprietary
 digital message format for all types of alerts and notifications. It
@@ -11,6 +11,20 @@ System (EAS)
 
 The CAP xml response follows the structure of the schema provided at
 http://docs.oasis-open.org/emergency/cap/v1.2/CAP-v1.2-os.html
+
+## CAP Editor Features
+
+The CAP editor tool is a solution that provides a range of functionalities to support the NMHS in seamlessly issuing CAP. It has been developed with an aim of increasing the adoption of CAP by NMHS in Africa. Some of the key features of the tool include: 
+
+- Possibility to run as standalone editor or integrate into Wagtail-CMS-based website
+- Search Engine Optimization support to increase visibility and attract targeted traffic to an alert 
+- Support for Approval Workflow from composer to approver, including commenting and email notification support 
+- Interoperable XML API of Alert List and Detail for integration with CAP Aggregators - Live CAP creation and editing preview 
+- Draw / Upload Polygon Functionality for Alert Area/Areas 
+- Simple user friendly and mobile friendly CAP alert creation and management 
+- Alert to Alert/Alerts Reference Linkage 
+- Published python package with version management and changelogs https://github.com/wmo-raf/cap-editor
+- Related Setup/Installation and Usage instructions 
 
 ## Creating a CAP Alert 
 
