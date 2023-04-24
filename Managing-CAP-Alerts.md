@@ -1,7 +1,22 @@
-## Creating a CAP Alert
+## CAP Editor <img style="float: right;" height="40" src="images/logo/caplogo.jpeg" markdown="1"> 
+
+The **Common Alerting Protocol (CAP)** provides an open, non-proprietary
+digital message format for all types of alerts and notifications. It
+does not address any particular application or telecommunications
+method. The CAP format is compatible with emerging techniques, such as
+Web services, as well as existing formats including the Specific Area
+Message Encoding (SAME) used for the United States' National Oceanic and
+Atmospheric Administration (NOAA) Weather Radio and the Emergency Alert
+System (EAS)
+
+The CAP xml response follows the structure of the schema provided at
+http://docs.oasis-open.org/emergency/cap/v1.2/CAP-v1.2-os.html
+
+## Creating a CAP Alert 
+
 
 With capeditor successfully installed, both the Alert Listing page and
-Alert Detail page will be available on wagtail admin interface.
+Alert Detail page will be available on CMS admin interface as child page of the home page.
 
     - AlertList
        |_ Alert 1
@@ -11,12 +26,14 @@ Create an `Alert Listing Page` by adding it as a child page and
 specifying the title of the page. This page will host a list of all
 alerts created.
 
-![Alert List Page](images/alert_list.png "Alert List Page")
+![Alert List Page](images/cap/cap_listing.png "Alert List Page")
 
 Create one or more `Alert Page` by adding it as a child to the
-`Alert Listing Page`
+`Alert Listing Page`. This page contains detailed desription about a CAP Alert that is issued.
 
-![Alert Detail Page](images/alert_detail.png "Alert Detail Page")
+![Alert Detail Page](images/cap/create_alert.png "Alert Detail Page")
+
+![Alert Detail Page](images/cap/alert_detail.png "Alert Detail Page")
 
 ------------------------------------------------------------------------
 
@@ -24,7 +41,7 @@ Create one or more `Alert Page` by adding it as a child to the
 
 The overall Document Object Model of an alert is as below:
 
-![Alert DOM](images/alert_sections/dom.jpg "CAP Document Object Model")
+![Alert DOM](images/cap/dom.jpg "CAP Document Object Model")
 
 ### A. Alert Identification
 
@@ -45,7 +62,7 @@ Reference IDs (references) and Incident ids (incidents)**.
 parameters.
 
 ![Alert
-Identification](images/alert_sections/alert_id.png "Alert Identification section")
+Identification](images/cap/alert_id.png "Alert Identification section")
 
 ### B. Alert Info
 
@@ -92,7 +109,7 @@ Description (areaDesc), Area Polygon/Polygons (polygon), Area
 Circle/Circles (circle), Area Geocode/Geocodes (geocode), Altitude
 (altitude), Ceiling (ceiling)**.
 
-![Alert Area](images/alert_sections/alert_area.png "Alert Area section")
+![Alert Area](images/cap/alert_area.png "Alert Area section")
 
 ### D. Alert Resource
 
@@ -114,8 +131,7 @@ This is an optional child section of the Alert Info Section i.e
 </alert>
 ```
 
-![Alert
-Resource](images/alert_sections/alert_resource.png "Alert Resource section")
+![Alert Resource](images/cap/alert_resource.png "Alert Resource section")
 
 Multiple instances of this section are allowed. It contains the
 **Description (resourceDesc), MIME Type (mimeType), File Size (size),
