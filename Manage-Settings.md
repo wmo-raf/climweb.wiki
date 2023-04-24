@@ -4,13 +4,9 @@ All settings can be found at the settings menu on the left side-bar. *Scroll dow
 
 This section covers:
 - Managing Organisation Settings
-
 - Managing Themes
-
 - Managing Integrations
-
 - Managing Languages
-
 - Managing Measurement Units
 
 ## Managing Organisation Settings
@@ -46,3 +42,4 @@ Multiple languages can be configured inorder to allow translation of the website
 Measurement units are useful in the recording of city forecasts. Currently available weather elements and their units are temperature and wind.
 
 ![Units](images/settings/units.png "Units")
+
