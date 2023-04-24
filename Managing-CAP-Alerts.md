@@ -1,4 +1,4 @@
-## CAP Editor <img style="float: right;" height="40" src="images/cap/caplogo.jpeg" markdown="1"> 
+## CAP Editor  <img style="float: right;" height="30" src="images/cap/caplogo.jpeg" markdown="1"> 
 
 The **Common Alerting Protocol (CAP)** provides an open, non-proprietary
 digital message format for all types of alerts and notifications. It
