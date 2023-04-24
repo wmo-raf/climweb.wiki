@@ -1,5 +1,3 @@
-## Managing Documents
-
 You can manage documents such as PDF files from the Documents interface. To access the Documents interface, click Documents in the Sidebar. This interface allows you to add documents to and remove documents from the Admin interface.
 
 ![Manage Documents](images/documents/manage_documents.png "Manage Documents")
