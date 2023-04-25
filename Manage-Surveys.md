@@ -6,3 +6,4 @@ The Survey editor can be accessed from the left side bar under surveys menu.
 
 ![Survey Explorer](images/surveys/survey_explorer.png "Survey Explorer")
 
+In progres...
