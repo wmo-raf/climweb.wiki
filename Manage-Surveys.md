@@ -52,21 +52,10 @@ By using the Designer tab, you have the ability to customize your survey. You ca
 | **Signature Pad**   | To capture a respondent's signature or any other hand-drawn input, use a type that allows respondents to draw their signature using mouse or touch gestures within a designated input area.  | ![Signature Pad](images/surveys/question-types-signature-pad.png "Signature Pad")       |
 | **Image**   | The Image type is used to include an image or video in the survey for presentation purposes only. This type does not generate a value to be saved in the survey results. |
 | **HTML**   | The HTML type can be used to format text, include links, and insert media or custom elements into the survey. This type is solely for presentation purposes and does not produce a value to be saved in the survey results. However, it is important to note that HTML content can be susceptible to security breaches. Therefore, make sure that any links inserted lead to trusted resources. |
-| **Expression**   | The Expression type is used to calculate values and present them to respondents. It can be utilized to sum up scores of previous responses, display current date and time, find an average value, and so on. The calculated value is then saved in the survey results. In the example image provided, the Expression type concatenates the first and last names to display a full name. 
-To define an expression in a survey question, type it into the Expression field found in the General category. Your expression can refer to other survey questions (such as {question1} + {question2}) or use pre-built calculation functions.  | ![Expression](images/surveys/question-types-expression.png "Expression")       |
+| **Expression**   | The Expression type is used to calculate values and present them to respondents. It can be utilized to sum up scores of previous responses, display current date and time, find an average value, and so on. The calculated value is then saved in the survey results. In the example image provided, the Expression type concatenates the first and last names to display a full name. To define an expression in a survey question, type it into the Expression field found in the General category. Your expression can refer to other survey questions (such as {question1} + {question2}) or use pre-built calculation functions.  | ![Expression](images/surveys/question-types-expression.png "Expression")       |
 | **File**   | The File type is used to enable respondents to upload files. They can drag and drop one or several files into the designated area or select files using the browser's Upload File dialog window. Once uploaded, the files are saved in the survey results as base64-encoded strings.  | ![File](images/surveys/question-types-file.png "File")       |
 | **Single-Choice Matrix**   | The Single-Choice Matrix type exhibits radio buttons arranged in rows and columns. Respondents can choose only one radio button within each row.  | ![Single-Choice Matrix](images/surveys/question-types-matrix-single-choice.png "Single-Choice Matrix")       |
-| **Multiple-Choice Matrix**   | The Multiple-Choice Matrix type displays rows and columns.  At their intersections, the matrix can display the following editors:
-- Dropdown
-- Checkbox
-- Radiogroup
-- Single Input
-- Comment
-- Boolean
-- Expression
-- Rating
-
-Respondents use these editors to select a desired value in each cell. The following image illustrates the Multiple-Choice Matrix type with the default Dropdown editors. | ![Surveys](images/surveys/question-types-matrix-multiple-choices.png "Surveys")       |
+| **Multiple-Choice Matrix**   | The Multiple-Choice Matrix type displays rows and columns. Respondents use these editors to select a desired value in each cell. The following image illustrates the Multiple-Choice Matrix type with the default Dropdown editors. | ![Surveys](images/surveys/question-types-matrix-multiple-choices.png "Surveys")       |
 | **Dynamic Matrix**   | The Dynamic Matrix type is similar to a [Multiple-Choice Matrix](https://surveyjs.io/survey-creator/documentation/end-user-guide#multiple-choice-matrix), but respondents can add and remove matrix rows.  | ![Dynamic Matrix](images/surveys/question-types-matrix-dynamic-rows.png "Dynamic Matrix")       |
 | **Multiple Text**   | Respondents enter their answers into multiple single-line text editors. Use the Multiple Text type for open-ended questions that require more than one short answer.  | ![Multiple Text](images/surveys/question-types-multiple-text.png "Multiple Text")       |
 | **Panel**   | The Panel type is a container for other questions and panels. Use this type to group several questions or panels and control them all together.     |
