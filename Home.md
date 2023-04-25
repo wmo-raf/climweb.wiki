@@ -26,10 +26,10 @@ During the design and development phase, fundamental factors were taken into con
 ![CMS Features](images/home/features.jpg "CMS Features")
 
 It factored in:
-- Well defined content structure and pages management, 
-- User-friendly interface with a modern look and feel
-- Great user experience and ease in locating content
-- A decentralized CMS architecture was adopted to allow management of departmental sections by different user roles and allow for content moderation and publishing workflows. ![centralization](images/home/centralization.jpg "centralization")
+- Well **defined content structure** and pages management, 
+- **User-friendly interface** with a modern look and feel
+- Great **user experience and ease** in locating content
+- A **decentralized CMS architecture** was adopted to allow management of departmental sections by different user roles and allow for content moderation and publishing **workflows**. ![centralization](images/home/centralization.jpg "centralization")
 
 
 ## Delivery and support
