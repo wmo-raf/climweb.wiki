@@ -22,7 +22,7 @@ Select a parent page e.g 'Home' and continue to edit the page and supply a Page 
 
 
 Navigate to the Survey creator to create form fields and their logic using the **Survey Creator** button.
-
+|
 ![Surveys](images/surveys/surveys.png "Surveys")
 
 
@@ -38,27 +38,27 @@ By using the Designer tab, you have the ability to customize your survey. You ca
 
 #### Question and Panel Types
 
-| Type      | Illustration |
-| ----------- | ----------- |
-| **Single Input**  | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.   ![Single Input](images/surveys/question-types-single-input.png "Single Input")       |
-| **Checkbox**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.   ![Surveys](images/surveys/question-types-checkbox.png "Surveys")       |
-| **Radiogroup**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.   ![Surveys](images/surveys/question-types-radiogroup.png "Surveys")       |
-| **Dropdown**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.   ![Surveys](images/surveys/question-types-dropdown.png "Surveys")       |
-| **Comment**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.   ![Surveys](images/surveys/question-types-comment.png "Surveys")       |
-| **Rating**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.   ![Surveys](images/surveys/question-types-rating.png "Surveys")       |
-| **Ranking**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.   ![Surveys](images/surveys/question-types-ranking.png "Surveys")       |
-| **Image Picker**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.   ![Surveys](images/surveys/question-types-imagepicker.png "Surveys") 
-| **Boolean**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.   ![Surveys](images/surveys/question-types-boolean.png "Surveys")       |
-| **Signature Pad**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.   ![Surveys](images/surveys/question-types-signature-pad.png "Surveys")       |
+| Type      | Illustration | Image |
+| ----------- | ----------- | ----- |
+| **Single Input**  | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor. |  ![Single Input](images/surveys/question-types-single-input.png "Single Input")       |
+| **Checkbox**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.  | ![Surveys](images/surveys/question-types-checkbox.png "Surveys")       |
+| **Radiogroup**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.  | ![Surveys](images/surveys/question-types-radiogroup.png "Surveys")       |
+| **Dropdown**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.  | ![Surveys](images/surveys/question-types-dropdown.png "Surveys")       |
+| **Comment**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.  | ![Surveys](images/surveys/question-types-comment.png "Surveys")       |
+| **Rating**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.  | ![Surveys](images/surveys/question-types-rating.png "Surveys")       |
+| **Ranking**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.  | ![Surveys](images/surveys/question-types-ranking.png "Surveys")       |
+| **Image Picker**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.  | ![Surveys](images/surveys/question-types-imagepicker.png "Surveys") 
+| **Boolean**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.  | ![Surveys](images/surveys/question-types-boolean.png "Surveys")       |
+| **Signature Pad**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.  | ![Surveys](images/surveys/question-types-signature-pad.png "Surveys")       |
 | **Image**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor. |
-| **Expression**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.   ![Surveys](images/surveys/question-types-expression.png "Surveys")       |
-| **File**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.   ![Surveys](images/surveys/question-types-file.png "Surveys")       |
-| **Single-Choice Matrix**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.   ![Surveys](images/surveys/question-types-matrix-single-choice.png "Surveys")       |
-| **Multiple-Choice Matrix**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.   ![Surveys](images/surveys/question-types-matrix-multiple-choices.png "Surveys")       |
-| **Dynamic Matrix**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.   ![Surveys](images/surveys/question-types-matrix-dynamic-rows.png "Surveys")       |
-| **Multiple Text**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.   ![Surveys](images/surveys/question-types-multiple-text.png "Surveys")       |
+| **Expression**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.  | ![Surveys](images/surveys/question-types-expression.png "Surveys")       |
+| **File**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.  | ![Surveys](images/surveys/question-types-file.png "Surveys")       |
+| **Single-Choice Matrix**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.  | ![Surveys](images/surveys/question-types-matrix-single-choice.png "Surveys")       |
+| **Multiple-Choice Matrix**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.  | ![Surveys](images/surveys/question-types-matrix-multiple-choices.png "Surveys")       |
+| **Dynamic Matrix**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.  | ![Surveys](images/surveys/question-types-matrix-dynamic-rows.png "Surveys")       |
+| **Multiple Text**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.  | ![Surveys](images/surveys/question-types-multiple-text.png "Surveys")       |
 | **Panel**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.     |
-| **Dynamic Panel**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.   ![Surveys](images/surveys/question-types-dynamic-panel.png "Surveys")       |
+| **Dynamic Panel**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.  | ![Surveys](images/surveys/question-types-dynamic-panel.png "Surveys")       |
 
 
 In progress...
