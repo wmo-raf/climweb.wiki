@@ -39,7 +39,7 @@ By using the Designer tab, you have the ability to customize your survey. You ca
 #### Question and Panel Types
 
 | Type      | Illustration | Image |
-| ----------- | ----------- | ----- |
+| -------- | ------- | --------- |
 | **Single Input**  | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor. |  ![Single Input](images/surveys/question-types-single-input.png "Single Input")       |
 | **Checkbox**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.  | ![Surveys](images/surveys/question-types-checkbox.png "Surveys")       |
 | **Radiogroup**   | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor.  | ![Surveys](images/surveys/question-types-radiogroup.png "Surveys")       |
