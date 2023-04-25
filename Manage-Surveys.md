@@ -38,7 +38,7 @@ By using the Designer tab, you have the ability to customize your survey. You ca
 
 #### Question and Panel Types
 
-| Type      | Illustration | <div style="width:290px">Image</div> |
+| Type      | Illustration | <div style="width:590px">Image</div> |
 | -------- | ----- | --------- |
 | **Single Input**  | For open-ended questions that necessitate brief responses, employ the Single Input type where respondents can input their answers using a single-line text editor. |  ![Single Input](images/surveys/question-types-single-input.png "Single Input")       |
 | **Checkbox**   | For questions that allow for multiple answers, utilize the Checkbox type where respondents can choose one or more options by clicking on the corresponding checkboxes. | ![Checkbox](images/surveys/question-types-checkbox.png "Checkbox")       |
