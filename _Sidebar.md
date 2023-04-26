@@ -4,7 +4,7 @@
     * [Delivery and support](#delivery-and-support)
     * [Core Components and Integrations](#core-components-and-integrations)
   * [Find Your Way Around](./Find-Your-Way-Around)
-    * [The Dashboard](#the-dashboard)
+    * [The Dashboard](Find-Your-Way-Around#the-dashboard)
     * [How to reach the Dashboard](#how-to-reach-the-dashboard)
     * [The Explorer Page](#the-explorer-page)
     * [Search the CMS](#search-the-cms)
