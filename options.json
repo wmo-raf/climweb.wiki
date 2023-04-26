@@ -10,8 +10,8 @@
       "Home.md"
     ]
   },
-  "separator": "a",
-  "linkTemplate": "%s",
+  "separator": ":-",
+  "linkTemplate": "./%s",
   "menuFile": "_Sidebar.md",
   "multilang": false,
   "menuOnly": true
