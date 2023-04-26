@@ -8,7 +8,6 @@ The **template Content Management System** is available for any NMHS wishing to 
 
 ![Stepwise Approach](images/home/stepwise_approach.jpg "Stepwise Approach")
 
-
 This new template offers:
 - a customisable and modern design
 - seamless marketing integrations
