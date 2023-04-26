@@ -38,18 +38,52 @@ For a smooth and efficient delivery of the CMS and customization of the website 
 
 ![CMS Support](images/home/support.jpg "CMS Support")
 
-## Integrations
-
-- Integration with Mailchimp and Mautic email marketing
-- Creating forms to collect user registration data
-- Saving / Exporting data to spreadsheet
-- Integration with Online Meeting Platforms
-- Google Translation
-- Embedding Multimedia Content - Youtube etc
-- Contact Us & Feedback Forms that goes to the correct staff
-- Layer manager for upload and geovisualization of raster and vector products
-- CAP Alert Editor
-- Integration with Norwegian Meteorological Institute City Forecasts API (yr.no)
+## Core Components and Integrations
+-   **User friendly website Content Management System**
+    -   Modern look and design, mobile friendly.
+    -   Adopts best practices and designs benchmarked for weather and climate information dissemination for NMHSs in Africa.
+    -   Easy to use and customise without technical skills.
+    -   Decentralised content management. Different staff can be assigned and manage different sections of the website.
+    -   Defined content publishing workflows. Editors and moderators can be defined for every section of the website.
+    -   Embedding Multimedia Content - Youtube etc.
+-   **Cap Alerts Publishing**
+    -   Modern Cap Editor with simple user friendly and mobile friendly CAP alert creation and management.
+    -   Moderated Publishing Workflow from CAP composer to approver, including commenting and email notification support.
+    -   Conforms to CAP Version 1.2 Standards.
+    -   Search Engine Optimisation support to increase visibility and attract targeted traffic to an alert.
+    -   Support for Approval Workflow from composer to approver, including commenting and email notification support.
+    -   Interoperable XML API of Alert List and Detail for integration with CAP Aggregators 
+    -   Live CAP creation and editing preview.
+    -   Draw / Upload Polygon Functionality for Alert Area/Areas.
+    -   Alert to Alert/Alerts Reference Linkage.
+-   **Events registrations and Integration with Online Meeting Platforms (Zoom)**
+    -   Create event registration forms hosted on the website.
+    -   Automatically send invitation emails to users as they register to events from the website.
+    -   Keep record of all your registrants for internal analysis.
+    -   Allow users registering to events to also subscribe to your products.
+-   **Interactive Georeferenced data visualisation**
+    -   Upload and visualise own gridded data (forecasts, advisories, climate data products) on a map.
+    -   Upload and visualise vector data (Point, areas) on a map.
+    -   Visualise own CAP alerts.
+    -   Visualise thematic/sectorial data products interactively.
+    -   Integrate external data sources ( from Regional Centers, Global Producing Centers, Satellite, Google Earth Engine etc).
+    -   Provide a platform to support impact based forecasts, analysis and advisories.
+-   **Email Marketing integration and user analytics**
+    -   Sign Up forms for users to subscribe to NMHSs products (using Mautic or Mailchimp).
+    -   Analyse your email marketing users data.
+-   **Survey creation and results analysis**
+    -   Create custom surveys hosted on own website.
+    -   Analyse results on interactive dashboards.
+-   **User analytics**
+    -   User base breakdown (eg. by sectors, gender, geographic area, etc, from user database - email marketing software).
+    -   User satisfaction (from surveys) data and trends .
+    -   Website traffic analytics (eg. google analytics) .
+    -   System traffic analytics (eg. hazards watch) .
+    -   Social media analytics 
+        -   Twitter
+        -   Facebook 
+        -   Instagram
+        -   Youtube
 
 ## Contents
 
