@@ -3,6 +3,7 @@
     * [Considerations during the design & development phase](#considerations-during-the-design--development-phase)
     * [Delivery and support](#delivery-and-support)
     * [Core Components and Integrations](#core-components-and-integrations)
+  * [Frequently Asked Questions](./Frequently-Asked-Questions)
   * [Find Your Way Around](./Find-Your-Way-Around)
     * [The Dashboard](Find-Your-Way-Around#the-dashboard)
     * [How to reach the Dashboard](Find-Your-Way-Around#how-to-reach-the-dashboard)
