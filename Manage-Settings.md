@@ -35,11 +35,8 @@ The CMS supports integrations with 3rd party softwares including Recaptcha, YouT
 
 Multiple languages can be configured inorder to allow translation of the website by users to their prefered language. A language prefix and name is required and default state to specify the primary language the website is published in.
 
-![Languages](images/settings/languages.png "Languages")
+![Languages](images/settings/manage_languages_explorer.png "Languages")
 
-## Managing Measurement Units
+![Languages](images/settings/manage_languages.png "Languages")
 
-Measurement units are useful in the recording of city forecasts. Currently available weather elements and their units are temperature and wind.
-
-![Units](images/settings/units.png "Units")
 
