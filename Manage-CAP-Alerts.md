@@ -115,12 +115,17 @@ Circle/Circles (circle), Area Geocode/Geocodes (geocode), Altitude
 
 
 The Alert area input accepts 4 options:
-- Admin Boundary (area is picked from predefined boundaries)
-- Circle (drawing a circle which specifies the latitude, longitude and radius)
-- Polygon (drawing a polygon)
-- Geocode (specifying area geocode name and value). Using this option presumes knowleged of the coding system
+- Admin Boundary (area is picked from predefined boundaries). To use this option, ensure that admin boundaries are initially loaded. Refer to SECTION ON Uploading boundaries for instructions
+![Alert Area boundary](images/cap/alert_area_boundary.png "Alert Area section")
 
-![Alert Area](images/cap/alert_area.png "Alert Area section")
+- Polygon (drawing a polygon)
+![Alert Area polygon](images/cap/alert_area_polygon.png "Alert Area section")
+
+- Circle (drawing a circle which specifies the latitude, longitude and radius)
+![Alert Area circle](images/cap/alert_area_circle.png "Alert Area section")
+
+- Geocode (specifying area geocode name and value). Using this option presumes knowleged of the coding system
+![Alert Area geocode](images/cap/alert_area_geocode.png "Alert Area section")
 
 ### D. Alert Resource
 
@@ -142,7 +147,13 @@ This is an optional child section of the Alert Info Section i.e
 </alert>
 ```
 
-![Alert Resource](images/cap/alert_resource.png "Alert Resource section")
+The Alert area input accepts 4 options:
+- File resource (takes in a file and description)
+![Alert Resource](images/cap/alert_resource_file.png "Alert Resource section")
+
+- External resource
+![Alert Resource](images/cap/alert_resource_external.png "Alert Resource section")
+
 
 Multiple instances of this section are allowed. It contains the
 **Description (resourceDesc), MIME Type (mimeType), File Size (size),
