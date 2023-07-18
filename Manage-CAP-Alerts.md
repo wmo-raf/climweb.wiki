@@ -29,25 +29,10 @@ The CAP editor tool is a solution that provides a range of functionalities to su
 ## Creating a CAP Alert 
 
 
-With capeditor successfully installed, both the Alert Listing page and
-Alert Detail page will be available on CMS admin interface as child page of the home page.
+To create a CAP Alert access the editor from the explorer menu as below and add a new cap alert page:
 
-    - AlertList
-       |_ Alert 1
-       |_ Alert 2
+![CAP Explorer](images/cap/cap_explorer.png "CAP Explorer")
 
-Create an `Alert Listing Page` by adding it as a child page and
-specifying the title of the page. This page will host a list of all
-alerts created.
-
-![Alert List Page](images/cap/cap_listing.png "Alert List Page")
-
-Create one or more `Alert Page` by adding it as a child to the
-`Alert Listing Page`. This page contains detailed desription about a CAP Alert that is issued.
-
-![Alert Detail Page](images/cap/create_alert.png "Alert Detail Page")
-
-![Alert Detail Page](images/cap/alert_detail.png "Alert Detail Page")
 
 ------------------------------------------------------------------------
 
@@ -76,9 +61,9 @@ Reference IDs (references) and Incident ids (incidents)**.
 parameters.
 
 ![Alert
-Identification](images/cap/alert_id.png "Alert Identification section")
+Identification](images/cap/alert_identification.png "Alert Identification section")
 
-### B. Alert Info
+### B. Alert Information
 
 This is an optional child section of the Alert Identification Section
 i.e
@@ -101,6 +86,9 @@ Expiration Date/Time (expires), Sender Name (senderName), Headline
 Information URL (web), Contact Info (contact) and Parameter/Parameters
 (parameter)**.
 
+![Alert
+Info](images/cap/alert_info.png "Alert Info")
+
 ### C. Alert Area
 
 This is an optional child section of the Alert Info Section i.e
@@ -122,6 +110,15 @@ Multiple instances of this section are allowed. It contains the **Area
 Description (areaDesc), Area Polygon/Polygons (polygon), Area
 Circle/Circles (circle), Area Geocode/Geocodes (geocode), Altitude
 (altitude), Ceiling (ceiling)**.
+
+![Alert Area](images/cap/alert_area_options.png "Alert Area section")
+
+
+The Alert area input accepts 4 options:
+- Admin Boundary (area is picked from predefined boundaries)
+- Circle (drawing a circle which specifies the latitude, longitude and radius)
+- Polygon (drawing a polygon)
+- Geocode (specifying area geocode name and value). Using this option presumes knowleged of the coding system
 
 ![Alert Area](images/cap/alert_area.png "Alert Area section")
 
