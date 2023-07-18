@@ -147,6 +147,10 @@ This is an optional child section of the Alert Info Section i.e
 </alert>
 ```
 
+Multiple instances of this section are allowed. It contains the
+**Description (resourceDesc), MIME Type (mimeType), File Size (size),
+URI (uri), Dereferenced URI (derefUri) and Digest (digest)**
+
 The Alert area input accepts 4 options:
 - File resource (takes in a file and description)
 ![Alert Resource](images/cap/alert_resource_file.png "Alert Resource section")
@@ -155,6 +159,55 @@ The Alert area input accepts 4 options:
 ![Alert Resource](images/cap/alert_resource_external.png "Alert Resource section")
 
 
-Multiple instances of this section are allowed. It contains the
-**Description (resourceDesc), MIME Type (mimeType), File Size (size),
-URI (uri), Dereferenced URI (derefUri) and Digest (digest)**
+### E. Additional CAP Inputs
+
+Addition alert information elements include parameters and event codes
+
+
+### F. Incidents
+
+This defines the reference incident to the current alert, if any.
+
+![Alert Incidents](images/cap/alert_incidents.png "Alert Incidents section")
+
+---
+
+## CAP Settings
+
+CAP Settings include sender name, sender identifier, contact details, hazard types and audience types.
+
+![CAP Settings](images/cap/cap_settings.png "CAP Settings")
+
+>Note: The creation of Hazard types will change the event input under alert information to a dropdown.
+
+![CAP Settings](images/cap/alert_hazard_types.png "CAP Settings")
+
+![CAP Settings](images/cap/alert_hazard_input.png "CAP Settings")
+
+
+
+## Setting up boundaries
+
+The boundary manager allows for the addition of boundaries to be used in the creation of an alert area using the admin boundary option.
+
+To access it, click on the boundary manager in the explorer menu as below and select Admin boundary settings to select the boundary data source and country/countries of interest. You will then need to add boundary data for the countries selected:
+
+![Boundary Settings](images/cap/boundary_settings_menu.png "Boundary Settings")
+
+Select the 'boundary data source' where you will download the boundaries. The current options are:
+
+- OCHA Administrative Boundary common Operational Datasets (COD-ABS) (*default*) https://data.humdata.org/
+- Global Administrative Areas 4.1 (GADM) https://gadm.org/download_country.html
+
+Add one or more countries
+
+To add boundary data, access the menu as below and click on 'Add Boundary' button:
+
+![Boundary Data](images/cap/add_boundary.png "Boundary Data")
+
+Load country boundaries at each of different levels (level 0 to 4) in zipped shapefile format
+
+![Boundary Loader](images/cap/boundary_loader.png "Boundary Loader")
+
+
+>note: Zip shapefiles seperately by Admin level before upload. 
