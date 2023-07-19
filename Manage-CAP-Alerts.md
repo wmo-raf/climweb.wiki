@@ -1,18 +1,13 @@
 ## CAP Editor  <img style="float: right;" height="30" src="images/cap/caplogo.jpeg" markdown="1"> 
 
-The **Common Alerting Protocol (CAP)** provides an open, non-proprietary
-digital message format for all types of alerts and notifications. It
-does not address any particular application or telecommunications
-method. The CAP format is compatible with emerging techniques, such as
-Web services, as well as existing formats including the Specific Area
-Message Encoding (SAME) used for the United States' National Oceanic and
-Atmospheric Administration (NOAA) Weather Radio and the Emergency Alert
-System (EAS)
+The **Common Alerting Protocol (CAP)** provides an open, non-proprietary digital message format for all types of alerts and notifications. It does not address any particular application or telecommunications method. The CAP format is compatible with emerging techniques, such as Web services, as well as existing formats including the Specific Area Message Encoding (SAME) used for the United States' National Oceanic and Atmospheric Administration (NOAA) Weather Radio and the Emergency Alert System (EAS)
 
 The CAP xml response follows the structure of the schema provided at
 http://docs.oasis-open.org/emergency/cap/v1.2/CAP-v1.2-os.html
 
 ## CAP Editor Features
+
+![CAP Preview](images/cap/cap_preview.png "CAP Preview")
 
 The CAP editor tool is a solution that provides a range of functionalities to support the NMHS in seamlessly issuing CAP. It has been developed with an aim of increasing the adoption of CAP by NMHS in Africa. Some of the key features of the tool include: 
 
@@ -115,7 +110,8 @@ Circle/Circles (circle), Area Geocode/Geocodes (geocode), Altitude
 
 
 The Alert area input accepts 4 options:
-- Admin Boundary (area is picked from predefined boundaries). To use this option, ensure that admin boundaries are initially loaded. Refer to SECTION ON Uploading boundaries for instructions
+- Admin Boundary (area is picked from predefined boundaries). To use this option, ensure that admin boundaries are initially loaded. Refer to [Setting up boundaries](Manage-CAP-Alerts#setting-up-boundaries) section. 
+
 ![Alert Area boundary](images/cap/alert_area_boundary.png "Alert Area section")
 
 - Polygon (drawing a polygon)
