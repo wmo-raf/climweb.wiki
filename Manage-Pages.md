@@ -1,6 +1,24 @@
+The section below gives an overall guide on the concept of a page and managing pages together with their elements. However, if you would prefer a guide to manage specific pages refer to sections listed below.
+
+- [Manage Products page](./Manage-Products)
+- [Manage Services page](./Manage-Services)
+- Manage Organisational pages
+    - Manage About page
+    - Manage Projects page
+    - Manage Partners page
+    - Manage Vacancies page
+    - Manage Tenders page
+- Manage Publications page
+- Manage Events page
+- Manage News Page
+- Manage Media Page
+- Manage Contact Us Page
+- Manage Feedback Page
+- Manage Flexible Pages (Flex Page)
+
 ## Creating new pages
 
-To create a new page, click … Actions and select the Add child page option. This creates a child page of the section you are currently in. In this case, a child page of the Breads page.
+To create a new page, click … Actions and select the Add child page option. This creates a child page of the section you are currently in. In this case, a child page of the Breads page. The **Home Page** is the top most page in the hierarchy.
 
 ![Creating pages](images/pages/create_page.png "Creating pages")
 

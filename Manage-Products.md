@@ -12,21 +12,7 @@ The creation of products follows the steps below:
 
 Assume you would like to have Dekadal Agromet Bulletin Products on the website, the practical way to do it using the steps above would be:
 
-### Step 1: Create a 'Dekadal Agromet Bulletin' Product and an 'Agromet Service Category'
-
-To create a product, navigate to the 'Snippets' section on the explorer menu and select 'Products' as below:
-
-![Products Explorer](images/products/products_explorer.png "Products Explorer")
-
-Click on 'Add product' to create a new product.
-
-![Add Product](images/products/add_product.png "Add Product")
-
-Fill in the form providing the name of the product e.g Dekadal Agromet Bulletin
-
-![Add Product](images/products/add_product_name.png "Add Product")
-
----
+### Step 1: Create an 'Agromet Service Category' and a 'Dekadal Agromet Bulletin' Product
 
 To create a service, navigate to the 'Snippets' section on the explorer menu and select 'Servies' as below:
 
@@ -39,6 +25,20 @@ Click on 'Add service' to create a new service.
 Provide service category name and choose an icon and save.
 
 ![Services Category](images/products/service_category.png "Services Category")
+
+---
+
+To create a product, navigate to the 'Snippets' section on the explorer menu and select 'Products' as below:
+
+![Products Explorer](images/products/products_explorer.png "Products Explorer")
+
+Click on 'Add product' to create a new product.
+
+![Add Product](images/products/add_product.png "Add Product")
+
+Fill in the form providing the name of the product e.g Dekadal Agromet Bulletin
+
+![Add Product](images/products/add_product_name.png "Add Product")
 
 ---
 
@@ -121,4 +121,4 @@ An example of a product based on Document/Bulletin product would be the type 'Do
 
 ![Add Product Options](images/products/product_options_document.png "Add Product Options")
 
->Note: When adding a new bulletin, you will only need to begin from [Creation of one or more product items for a product page](Manage-Products#step-5-creation-of-one-or-more-product-items-for-a-product-page) section above to upload the document or any related text and images about a new period.
+>Note: When adding a new bulletin, you will only need to begin from Step 5: [Creation of one or more product items for a product page](Manage-Products#step-5-creation-of-one-or-more-product-items-for-a-product-page) section above to upload the document or any related text and images about a new period.

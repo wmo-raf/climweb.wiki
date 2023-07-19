@@ -181,7 +181,6 @@ CAP Settings include sender name, sender identifier, contact details, hazard typ
 ![CAP Settings](images/cap/alert_hazard_input.png "CAP Settings")
 
 
-
 ## Setting up boundaries
 
 The boundary manager allows for the addition of boundaries to be used in the creation of an alert area using the admin boundary option.
