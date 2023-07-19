@@ -12,11 +12,11 @@ Assume you would like to have Agrometeorology Service on the website, the practi
 
 ### Step 1: Create an 'Agromet Service Category'
 
-To create a service, navigate to the 'Snippets' section on the explorer menu and select 'Servies' as below:
+To create a service, navigate to the 'Snippets' section on the explorer menu and select 'Servies Categories' as below:
 
 ![Services Explorer](images/products/services_explorer.png "Services Explorer")
 
-Click on 'Add service' to create a new service.
+Click on 'Add service category' to create a new service.
 
 ![Services Category](images/products/add_service_category.png "Services Category")
 
@@ -34,6 +34,8 @@ A listing page is a page that holds a list of pages. For example, a Service List
 
 To create this page navigate to the 'pages' item on the explorer menu as shown below and click on the pages item at the top.
 
+Note: This option will only appear if no service listing page already exists as there can only be on instance/occurrrence of a service listing page.
+
 ![Pages Explorer](images/pages/pages_explorer.png "Pages Explorer")
 
 Hover over the Home item and click 'Add Child Page'
@@ -47,6 +49,8 @@ Select Service List Page from the type of pages provided.
 Provide a the page title and Heading and either save draft, publish or submit to moderation depending on your previlleges.
 
 ![Add Service List Page](images/services/service_list_page.png "Add Service List Page")
+
+---
 
 ### Step 3: Create a service page
 
@@ -82,5 +86,3 @@ The sections of a service page include:
 
 
 >note: Projects, Events, News and Publications are linked to the service in their respective pages.
-
-

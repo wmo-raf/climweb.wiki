@@ -25,7 +25,7 @@
     * [Creation of Services](Manage-Services#creation-of-services)
     * [Service Creation Example Scenario](Manage-Services#service-creation-example-scenario)
   * [Manage CAP Alerts](./Manage-CAP-Alerts)
-    * [CAP Editor](Manage-CAP-Alerts#cap-editor--)
+    * [CAP Editor](Manage-CAP-Alerts#cap-editor)
     * [CAP Editor Features](Manage-CAP-Alerts#cap-editor-features)
     * [Creating a CAP Alert](Manage-CAP-Alerts#creating-a-cap-alert)
     * [Sections in the Alert Page and corresponding XML](Manage-CAP-Alerts#sections-in-the-alert-page-and-corresponding-xml)
