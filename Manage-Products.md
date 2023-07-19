@@ -40,6 +40,7 @@ Provide service category name and choose an icon and save.
 
 ![Services Category](images/products/service_category.png "Services Category")
 
+---
 
 ### Step 2: Creation of one or more product categories for each of the products
 
@@ -56,6 +57,7 @@ Category 1 and 2 can contain text and images and allows you to break down your b
 
 ![Add Product](images/products/product_preview.png "Add Product")
 
+---
 
 ### Step 3: Creation of one or more product item types for each of the product categories
 
@@ -76,6 +78,7 @@ A preview of these product item types to the public would appear as below on the
 
 ![Add Product](images/products/product_preview.png "Add Product")
 
+---
 ### Step 4: Creation of a product page that will serve all products for a specific category
 
 Once a product, its categories and items have been defined, a product page can be created to hold all products linked to it. To create this, navigate to 'pages' in the explorer menu and click on products.
@@ -92,6 +95,7 @@ Choose the relevant service category and product as below. Fill in another neces
 
 Save draft / Publish page.
 
+---
 ### Step 5: Creation of one or more product items for a product page
 
 Add a product item by hovering over Dekadal Agromet Bulletin and selecting 'add child page'.
