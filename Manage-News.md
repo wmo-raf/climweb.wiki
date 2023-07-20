@@ -6,9 +6,9 @@ The creation of news follows the steps below:
 2. Create a news listing page
 3. Create a news page
 
-## news Creation Example Scenario
+## News Creation Example Scenario
 
-Assume you would like to have news relating to Agrometeorology on the website, the practical way to do it using the steps above would be:
+Assume you would like to have news on the website, the practical way to do it using the steps above would be:
 
 ### Step 1: Create an news type
 
