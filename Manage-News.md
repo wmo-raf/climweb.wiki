@@ -12,17 +12,17 @@ Assume you would like to have news on the website, the practical way to do it us
 
 ### Step 1: Create an news type
 
-To create a news type, navigate to the 'Snippets' section on the explorer menu and select 'news Types' as below:
+To create a news type, navigate to the 'Snippets' section on the explorer menu and select 'News Types' as below:
 
-![news Explorer](images/news/news_explorer.png "news Explorer")
+![News Explorer](images/news/news_explorer.png "News Explorer")
 
 Click on 'Add news Type' to create a new news type.
 
-![news Type](images/news/add_news_type.png "news Type")
+![News Type](images/news/add_news_type.png "News Type")
 
 Provide news type name and choose an icon and save.
 
-![news Type](images/news/news_type.png "news Type")
+![News Type](images/news/news_type.png "News Type")
 
 ---
 
@@ -30,7 +30,7 @@ Provide news type name and choose an icon and save.
 
 A listing page is a page that holds a list of pages. For example, a news Listing page would hold one or more news. It lists the banner, latest featured news and all other news.
 
-![news List Preview](images/news/news_list_preview.png "news List Preview")
+![News List Preview](images/news/news_list_preview.png "News List Preview")
 
 To create this page navigate to the 'pages' item on the explorer menu as shown below and click on the pages item at the top.
 
@@ -44,11 +44,11 @@ Hover over the Home item and click 'Add Child Page'
 
 Select news List Page from the type of pages provided.
 
-![Add news List Page](images/news/add_news_list.png "Add news List Page")
+![Add News List Page](images/news/add_news_list.png "Add News List Page")
 
 Provide a the page title, banner image, title, subtitle and call to action and either save draft, publish or submit to moderation depending on your previlleges.
 
-![Add news List Page](images/news/news_list_page.png "Add news List Page")
+![Add News List Page](images/news/news_list_page.png "Add News List Page")
 
 ---
 
@@ -60,7 +60,7 @@ This will navigate to the list of pages under the home page including the news l
 
 ---
 
-![news Page Sections](images/news/news_sections.png "news Page Sections")
+![News Page Sections](images/news/news_sections.png "News Page Sections")
 
 
 The sections of a service page include:
@@ -69,8 +69,6 @@ The sections of a service page include:
 - **Relevant Service** - selected from previously prepared service categories. Refer to [Create Services Categories Section](./Manage-Services#step-1-create-an-agromet-service-category) to create service categories.
 
 - **Relevant Projects** - select from previously prepared projects. Please refer [Manage Projects](./Manage-Projects) to guide on creation of projects.
-
-- **news Image** - This can be a screenshot of the front page of the news
 
 - **Post date** - the date the news was published
 
@@ -87,5 +85,4 @@ The sections of a service page include:
 - **Is visible on homepage** - If enabled, the news will appear in the homepage as an alert/latest update
 
 
-
->Note: To create additional news in the future you would need to begin from [Step 3: Create a news page](./Manage-news#step-3-create-a-news-page).
+>Note: To create additional news in the future you would need to begin from [Step 3: Create a news page](./Manage-news#step-3-create-a-news-page) if the desired news type is already defined.
