@@ -1,3 +1,5 @@
+![Creating pages](images/pages/page_hierarchy.png "Creating pages")
+
 The section below gives an overall guide on the concept of a page and managing pages together with their elements. However, if you would prefer a guide to manage specific pages refer to sections listed below.
 
 - [Manage Products page](./Manage-Products)
