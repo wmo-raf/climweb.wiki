@@ -146,10 +146,10 @@ Core Components and Integrations
    -  User satisfaction (from surveys) data and trends .
    -  Website traffic analytics (eg. google analytics) .
    -  System traffic analytics (eg. hazards watch) .
-   -  Social media analytics 
+   -  Social media analytics
 
       -  Twitter
-      -  Facebook 
+      -  Facebook
       -  Instagram
       -  Youtube
 

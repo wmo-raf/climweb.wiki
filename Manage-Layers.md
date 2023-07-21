@@ -1,3 +1,0 @@
-## WMS Sources
-
-## File sources
