@@ -1,4 +1,4 @@
-# Manage Organisational Pages
+# Manage Organisation Pages
 
 ![Organisation page](images/organisation/organisation_preview.png "Organisation page")
 
@@ -9,6 +9,8 @@ The Organisational Index page lists the pages below:
 3. [Projects](./Manage-Projects)
 4. [Tenders & Consultancies](./Manage-Tenders)
 5. [Vacancies](./Manage-Vacancies)
+
+---
 
 To create the overall organisation page that houses the pages above, begin by adding a child page to the home page and selecting 'Organisation Index Page'. 
 
