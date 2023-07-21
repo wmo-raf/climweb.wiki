@@ -33,6 +33,7 @@
   * [Manage Organisation Pages](./Manage-Organisation)
     * [Manage About Page](./Manage-About)
     * [Manage Projects](./Manage-Projects)
+    * [Manage Partners](./Manage-Partners)
   * [Manage CAP Alerts](./Manage-CAP-Alerts)
     * [CAP Editor](Manage-CAP-Alerts#cap-editor)
     * [CAP Editor Features](Manage-CAP-Alerts#cap-editor-features)
