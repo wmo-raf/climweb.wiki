@@ -13,7 +13,7 @@ For calls to action, such as newsletter sign-up blocks, that may be consistent a
 
 You can access the snippets by clicking **Snippets** in the Sidebar. Clicking **Snippets** takes you to the Snippets interface. To add, edit, or delete a snippet, click the snippet type that interests you. Clicking the snippet type takes you to the edit screen, from which you can add, edit, or delete a snippet. Hovering over an individual snippet displays the options to edit or delete that snippet. To add a new snippet to the snippet type, click **Add (snippet type)**.
 
-![Snippet Explorer](images/snippets/snippet_explorer.png "Snippet Explorer")
+![Snippet Explorer](_static/snippets/snippet_explorer.png "Snippet Explorer")
 
 >Editing a snippet changes it on all of the pages on which it appears. In the top-right corner of the Snippet edit screen, you can see a label saying how many times you have used the snippet. Clicking this label displays a listing of all of these pages.
 

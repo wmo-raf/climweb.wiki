@@ -1,4 +1,4 @@
-## CAP Editor  <img style="float: right;" height="30" src="images/cap/caplogo.jpeg" markdown="1"> 
+## CAP Editor  <img style="float: right;" height="30" src="_static/cap/caplogo.jpeg" markdown="1"> 
 
 The **Common Alerting Protocol (CAP)** provides an open, non-proprietary digital message format for all types of alerts and notifications. It does not address any particular application or telecommunications method. The CAP format is compatible with emerging techniques, such as Web services, as well as existing formats including the Specific Area Message Encoding (SAME) used for the United States' National Oceanic and Atmospheric Administration (NOAA) Weather Radio and the Emergency Alert System (EAS)
 
@@ -7,7 +7,7 @@ http://docs.oasis-open.org/emergency/cap/v1.2/CAP-v1.2-os.html
 
 ## CAP Editor Features
 
-![CAP Preview](images/cap/cap_preview.png "CAP Preview")
+![CAP Preview](_static/cap/cap_preview.png "CAP Preview")
 
 The CAP editor tool is a solution that provides a range of functionalities to support the NMHS in seamlessly issuing CAP. It has been developed with an aim of increasing the adoption of CAP by NMHS in Africa. Some of the key features of the tool include: 
 
@@ -26,7 +26,7 @@ The CAP editor tool is a solution that provides a range of functionalities to su
 
 To create a CAP Alert access the editor from the explorer menu as below and add a new cap alert page:
 
-![CAP Explorer](images/cap/cap_explorer.png "CAP Explorer")
+![CAP Explorer](_static/cap/cap_explorer.png "CAP Explorer")
 
 
 ------------------------------------------------------------------------
@@ -35,7 +35,7 @@ To create a CAP Alert access the editor from the explorer menu as below and add 
 
 The overall Document Object Model of an alert is as below:
 
-![Alert DOM](images/cap/dom.jpg "CAP Document Object Model")
+![Alert DOM](_static/cap/dom.jpg "CAP Document Object Model")
 
 ### A. Alert Identification
 
@@ -56,7 +56,7 @@ Reference IDs (references) and Incident ids (incidents)**.
 parameters.
 
 ![Alert
-Identification](images/cap/alert_identification.png "Alert Identification section")
+Identification](_static/cap/alert_identification.png "Alert Identification section")
 
 ### B. Alert Information
 
@@ -82,7 +82,7 @@ Information URL (web), Contact Info (contact) and Parameter/Parameters
 (parameter)**.
 
 ![Alert
-Info](images/cap/alert_info.png "Alert Info")
+Info](_static/cap/alert_info.png "Alert Info")
 
 ### C. Alert Area
 
@@ -106,22 +106,22 @@ Description (areaDesc), Area Polygon/Polygons (polygon), Area
 Circle/Circles (circle), Area Geocode/Geocodes (geocode), Altitude
 (altitude), Ceiling (ceiling)**.
 
-![Alert Area](images/cap/alert_area_options.png "Alert Area section")
+![Alert Area](_static/cap/alert_area_options.png "Alert Area section")
 
 
 The Alert area input accepts 4 options:
 - Admin Boundary (area is picked from predefined boundaries). To use this option, ensure that admin boundaries are initially loaded. Refer to [Setting up boundaries](Manage-CAP-Alerts#setting-up-boundaries) section. 
 
-![Alert Area boundary](images/cap/alert_area_boundary.png "Alert Area section")
+![Alert Area boundary](_static/cap/alert_area_boundary.png "Alert Area section")
 
 - Polygon (drawing a polygon)
-![Alert Area polygon](images/cap/alert_area_polygon.png "Alert Area section")
+![Alert Area polygon](_static/cap/alert_area_polygon.png "Alert Area section")
 
 - Circle (drawing a circle which specifies the latitude, longitude and radius)
-![Alert Area circle](images/cap/alert_area_circle.png "Alert Area section")
+![Alert Area circle](_static/cap/alert_area_circle.png "Alert Area section")
 
 - Geocode (specifying area geocode name and value). Using this option presumes knowleged of the coding system
-![Alert Area geocode](images/cap/alert_area_geocode.png "Alert Area section")
+![Alert Area geocode](_static/cap/alert_area_geocode.png "Alert Area section")
 
 ### D. Alert Resource
 
@@ -149,10 +149,10 @@ URI (uri), Dereferenced URI (derefUri) and Digest (digest)**
 
 The Alert area input accepts 4 options:
 - File resource (takes in a file and description)
-![Alert Resource](images/cap/alert_resource_file.png "Alert Resource section")
+![Alert Resource](_static/cap/alert_resource_file.png "Alert Resource section")
 
 - External resource
-![Alert Resource](images/cap/alert_resource_external.png "Alert Resource section")
+![Alert Resource](_static/cap/alert_resource_external.png "Alert Resource section")
 
 
 ### E. Additional CAP Inputs
@@ -164,7 +164,7 @@ Addition alert information elements include parameters and event codes
 
 This defines the reference incident to the current alert, if any.
 
-![Alert Incidents](images/cap/alert_incidents.png "Alert Incidents section")
+![Alert Incidents](_static/cap/alert_incidents.png "Alert Incidents section")
 
 ---
 
@@ -172,13 +172,13 @@ This defines the reference incident to the current alert, if any.
 
 CAP Settings include sender name, sender identifier, contact details, hazard types and audience types.
 
-![CAP Settings](images/cap/cap_settings.png "CAP Settings")
+![CAP Settings](_static/cap/cap_settings.png "CAP Settings")
 
 >Note: The creation of Hazard types will change the event input under alert information to a dropdown.
 
-![CAP Settings](images/cap/alert_hazard_types.png "CAP Settings")
+![CAP Settings](_static/cap/alert_hazard_types.png "CAP Settings")
 
-![CAP Settings](images/cap/alert_hazard_input.png "CAP Settings")
+![CAP Settings](_static/cap/alert_hazard_input.png "CAP Settings")
 
 
 ## Setting up boundaries
@@ -187,7 +187,7 @@ The boundary manager allows for the addition of boundaries to be used in the cre
 
 To access it, click on the boundary manager in the explorer menu as below and select Admin boundary settings to select the boundary data source and country/countries of interest. You will then need to add boundary data for the countries selected:
 
-![Boundary Settings](images/cap/boundary_settings_menu.png "Boundary Settings")
+![Boundary Settings](_static/cap/boundary_settings_menu.png "Boundary Settings")
 
 Select the 'boundary data source' where you will download the boundaries. The current options are:
 
@@ -198,11 +198,11 @@ Add one or more countries
 
 To add boundary data, access the menu as below and click on 'Add Boundary' button:
 
-![Boundary Data](images/cap/add_boundary.png "Boundary Data")
+![Boundary Data](_static/cap/add_boundary.png "Boundary Data")
 
 Load country boundaries at each of different levels (level 0 to 4) in zipped shapefile format
 
-![Boundary Loader](images/cap/boundary_loader.png "Boundary Loader")
+![Boundary Loader](_static/cap/boundary_loader.png "Boundary Loader")
 
 
 >note: Zip shapefiles seperately by Admin level before upload. 
