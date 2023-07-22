@@ -1,5 +1,0 @@
-WMS Sources
------------
-
-File sources
-------------
