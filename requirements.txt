@@ -6,3 +6,4 @@ pyenchant
 sphinxcontrib-spelling
 sphinx_copybutton
 Django
+wagtail
