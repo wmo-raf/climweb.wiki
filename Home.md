@@ -16,6 +16,8 @@ It adopts **best practices in data visualization and hydro meteorological depart
 
 The CAP editor is expected to **increase the adoption of the Common Alerting Protocol in Africa**, key to increasing the reach of alerts, and their connectivity to broadcast, web and mobile networks. Africa remains one of the world's most vulnerable regions to climate change and increasing extremes. Increasing the protection of the population through improved climate and early warning communications is crucial. 
 
+---
+
 ## Considerations during the design & development phase
 
 During the design and development phase, fundamental factors were taken into consideration to ensure the delivery of a Content Management System that would improve the efficiency of management. 
@@ -28,6 +30,7 @@ It factored in:
 - Great **user experience and ease** in locating content
 - A **decentralized CMS architecture** was adopted to allow management of departmental sections by different user roles and allow for content moderation and publishing **workflows**. ![centralization](_static/images/home/centralization.jpg "centralization")
 
+---
 
 ## Delivery and support
 
@@ -35,15 +38,21 @@ For a smooth and efficient delivery of the CMS and customization of the website 
 
 ![CMS Support](_static/images/home/support.jpg "CMS Support")
 
+---
+
 ## Core Components and Integrations
+
 -   **User friendly website Content Management System**
+
     -   Modern look and design, mobile friendly.
     -   Adopts best practices and designs benchmarked for weather and climate information dissemination for NMHSs in Africa.
     -   Easy to use and customise without technical skills.
     -   Decentralised content management. Different staff can be assigned and manage different sections of the website.
     -   Defined content publishing workflows. Editors and moderators can be defined for every section of the website.
     -   Embedding Multimedia Content - Youtube etc.
+
 -   **Cap Alerts Publishing**
+
     -   Modern Cap Editor with simple user friendly and mobile friendly CAP alert creation and management.
     -   Moderated Publishing Workflow from CAP composer to approver, including commenting and email notification support.
     -   Conforms to CAP Version 1.2 Standards.
@@ -53,25 +62,35 @@ For a smooth and efficient delivery of the CMS and customization of the website 
     -   Live CAP creation and editing preview.
     -   Draw / Upload Polygon Functionality for Alert Area/Areas.
     -   Alert to Alert/Alerts Reference Linkage.
+
 -   **Events registrations and Integration with Online Meeting Platforms (Zoom)**
+
     -   Create event registration forms hosted on the website.
     -   Automatically send invitation emails to users as they register to events from the website.
     -   Keep record of all your registrants for internal analysis.
     -   Allow users registering to events to also subscribe to your products.
+
 -   **Interactive Georeferenced data visualisation**
+
     -   Upload and visualise own gridded data (forecasts, advisories, climate data products) on a map.
     -   Upload and visualise vector data (Point, areas) on a map.
     -   Visualise own CAP alerts.
     -   Visualise thematic/sectorial data products interactively.
     -   Integrate external data sources ( from Regional Centers, Global Producing Centers, Satellite, Google Earth Engine etc).
     -   Provide a platform to support impact based forecasts, analysis and advisories.
+
 -   **Email Marketing integration and user analytics**
+
     -   Sign Up forms for users to subscribe to NMHSs products (using Mautic or Mailchimp).
     -   Analyse your email marketing users data.
+
 -   **Survey creation and results analysis**
+
     -   Create custom surveys hosted on own website.
     -   Analyse results on interactive dashboards.
+
 -   **User analytics**
+
     -   User base breakdown (eg. by sectors, gender, geographic area, etc, from user database - email marketing software).
     -   User satisfaction (from surveys) data and trends .
     -   Website traffic analytics (eg. google analytics) .
@@ -81,21 +100,3 @@ For a smooth and efficient delivery of the CMS and customization of the website 
         -   Facebook 
         -   Instagram
         -   Youtube
-
-## Contents
-
-Navigate to any of the pages below for more information or use the right sidebar:- 
-* [Configuring workflows for moderation](https://github.com/wmo-raf/nmhs-cms/wiki/Configuring-workflows-for-moderation)
-* [Find Your Way Around](https://github.com/wmo-raf/nmhs-cms/wiki/Find-Your-Way-Around)
-* [Manage CAP Alerts](https://github.com/wmo-raf/nmhs-cms/wiki/Manage-CAP-Alerts)
-* [Manage City Forecasts](https://github.com/wmo-raf/nmhs-cms/wiki/Manage-City-Forecasts)
-* [Manage Collections](https://github.com/wmo-raf/nmhs-cms/wiki/Manage-Collections)
-* [Manage Documents](https://github.com/wmo-raf/nmhs-cms/wiki/Manage-Documents)
-* [Manage Forms](https://github.com/wmo-raf/nmhs-cms/wiki/Manage-Forms)
-* [Manage Images and Icons](https://github.com/wmo-raf/nmhs-cms/wiki/Manage-Images-and-Icons)
-* [Manage Layers](https://github.com/wmo-raf/nmhs-cms/wiki/Manage-Layers)
-* [Manage Menus](https://github.com/wmo-raf/nmhs-cms/wiki/Manage-Menus)
-* [Manage Pages](https://github.com/wmo-raf/nmhs-cms/wiki/Manage-Pages)
-* [Manage Settings](https://github.com/wmo-raf/nmhs-cms/wiki/Manage-Settings)
-* [Manage Snippets](https://github.com/wmo-raf/nmhs-cms/wiki/Manage-Snippets)
-* [Manage Users and Roles](https://github.com/wmo-raf/nmhs-cms/wiki/Manage-Users-and-Roles)
