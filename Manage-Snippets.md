@@ -1,3 +1,5 @@
+# Manage Snippets
+
 ## Using Snippets
 
 Snippets allow you to create elements on a website once and reuse them in multiple places. You only have to change something in a snippet once, and the changes appear in all occurrences.

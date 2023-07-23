@@ -1,3 +1,5 @@
+# Manage Collections
+
 You can control access to specific sets of images and documents by setting up collections. By default, all images and documents belong to the root collection, but users with appropriate permissions can create new collections from the Collections interface. Go to Settings > Collections from the Wagtail Sidebar to access the Collections interface.
 
 ![Collections Explorer](_static/images/collections/collections_explorer.png "Collections Explorer")

@@ -1,4 +1,6 @@
-# Creation of Publications
+# Manage Publications
+
+## Creation of Publications
 
 The creation of publications follows the steps below:
 
@@ -14,15 +16,15 @@ Assume you would like to have publication relating to Agrometeorology on the web
 
 To create a publication type, navigate to the 'Snippets' section on the explorer menu and select 'Publication Types' as below:
 
-![Publications Explorer](_static/images/publications/publications_explorer.png "Publications Explorer")
+![Publications Explorer](../_static/images/publications/publications_explorer.png "Publications Explorer")
 
 Click on 'Add Publication Type' to create a new publication type.
 
-![Publications Type](_static/images/publications/add_publication_type.png "Publications Type")
+![Publications Type](../_static/images/publications/add_publication_type.png "Publications Type")
 
 Provide publication type name and choose an icon and save.
 
-![Publications Type](_static/images/publications/publication_type.png "Publications Type")
+![Publications Type](../_static/images/publications/publication_type.png "Publications Type")
 
 ---
 
@@ -30,25 +32,25 @@ Provide publication type name and choose an icon and save.
 
 A listing page is a page that holds a list of pages. For example, a Publication Listing page would hold one or more publications. It lists the banner, latest 3 featured publications and all other publications.
 
-![Publication List Preview](_static/images/publications/publication_list_preview.png "Publication List Preview")
+![Publication List Preview](../_static/images/publications/publication_list_preview.png "Publication List Preview")
 
 To create this page navigate to the 'pages' item on the explorer menu as shown below and click on the pages item at the top.
 
 Note: This option will only appear if no publication listing page already exists as there can only be on instance/occurrrence of a publication listing page.
 
-![Pages Explorer](_static/images/pages/pages_explorer.png "Pages Explorer")
+![Pages Explorer](../_static/images/pages/pages_explorer.png "Pages Explorer")
 
 Hover over the Home item and click 'Add Child Page'
 
-![Add Child Page](_static/images/pages/add_child_page.png "Add Child Page")
+![Add Child Page](../_static/images/pages/add_child_page.png "Add Child Page")
 
 Select Publication List Page from the type of pages provided.
 
-![Add Publication List Page](_static/images/publications/add_publication_list.png "Add Publication List Page")
+![Add Publication List Page](../_static/images/publications/add_publication_list.png "Add Publication List Page")
 
 Provide a the page title, banner image, title, subtitle and call to action and either save draft, publish or submit to moderation depending on your previlleges.
 
-![Add Publication List Page](_static/images/publications/publication_list_page.png "Add Publication List Page")
+![Add Publication List Page](../_static/images/publications/publication_list_page.png "Add Publication List Page")
 
 ---
 
@@ -56,11 +58,11 @@ Provide a the page title, banner image, title, subtitle and call to action and e
 
 This will navigate to the list of pages under the home page including the publication list page you just created. Hover over the the publication listing page and click on 'add child page'.
 
-![Add Publication Page](_static/images/publications/add_publication.png "Add Publication Page")
+![Add Publication Page](../_static/images/publications/add_publication.png "Add Publication Page")
 
 ---
 
-![Publication Page Sections](_static/images/publications/publication_sections.png "Publication Page Sections")
+![Publication Page Sections](../_static/images/publications/publication_sections.png "Publication Page Sections")
 
 
 The sections of a service page include:

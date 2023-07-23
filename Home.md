@@ -1,8 +1,6 @@
-# NMHS Content Management System User Guide
+# Introduction
 
 ![CMS Kit](_static/images/home/cms_package_kit.jpg "CMS Kit")
-
-## Introduction
 
 The **template Content Management System** is available for any NMHS wishing to upgrade its website. This initiative was developed as part of targeted support for African NMHSs in their digital transformation journey. The template was presented to technical experts from NMHSs during a [training in early warning communications](https://public.wmo.int/en/resources/meteoworld/building-capacity-africa-achieve-early-warnings-all).
 

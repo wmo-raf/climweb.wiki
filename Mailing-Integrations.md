@@ -1,3 +1,5 @@
+# Mailing Integrations
+
 ## Mautic
 
 Mautic is an open-source alternative to Mailchimp. 

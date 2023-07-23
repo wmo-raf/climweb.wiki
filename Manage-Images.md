@@ -1,4 +1,4 @@
-Manage Images and Icons
+# Manage Images
 
 ## Add, edit, and remove images
 
@@ -28,10 +28,3 @@ You can set the focal area of an image by clicking the image to access its edit 
 
 To remove the focal area, click Remove focal area in the edit screen.
 
-## Add, edit, and remove SVG icons
-
-If you want to edit, add, or remove SVG icons from the Admin interface outside of the individual pages, you can do so from the SVG Icons interface. To access the SVG Icons interface, click Images in the Sidebar.
-
-Managing SVG Icons uses the same process as managing images.
-
-![Manage Icons](_static/images/icons_and_images/manage_icons.png "Manage Icons")

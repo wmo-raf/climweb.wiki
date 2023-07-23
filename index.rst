@@ -14,20 +14,20 @@ Index
    Home
    Frequently-Asked-Questions
    Find-Your-Way-Around
-   Manage-Pages
-   Manage-Products
-   Manage-Services
-   Manage-Publications
-   Manage-News
-   Manage-Organisation-Pages
+   manage_pages/index
+   manage_settings/index
    Manage-CAP-Alerts
    Manage-City-Forecasts
    Manage-Layers
-   Manage-Intergations
    Manage-Surveys
    Manage-Collections
    Manage-Documents
    Manage-Forms
+   Mailing-Integrations
+   Manage-Images
+   Manage-Snippets
+   
+   
 
 
 

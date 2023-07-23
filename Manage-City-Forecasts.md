@@ -1,3 +1,5 @@
+# Manage City Forecasts
+
 ![Preview Home](_static/images/city_forecasts/preview_home.png "Preview Home")
 
 City forecasts displayed on the homepage, and forecasts page can be added through the CMS in two ways:

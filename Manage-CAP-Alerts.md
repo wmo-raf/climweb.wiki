@@ -1,7 +1,5 @@
 # CAP Editor  
 
-## Introdution <img style="float: right;" height="30" src="_static/images/cap/caplogo.jpeg" markdown="1"> 
-
 The **Common Alerting Protocol (CAP)** provides an open, non-proprietary digital message format for all types of alerts and notifications. It does not address any particular application or telecommunications method. The CAP format is compatible with emerging techniques, such as Web services, as well as existing formats including the Specific Area Message Encoding (SAME) used for the United States' National Oceanic and Atmospheric Administration (NOAA) Weather Radio and the Emergency Alert System (EAS)
 
 The CAP xml response follows the structure of the schema provided at
@@ -112,7 +110,7 @@ Circle/Circles (circle), Area Geocode/Geocodes (geocode), Altitude
 
 
 The Alert area input accepts 4 options:
-- Admin Boundary (area is picked from predefined boundaries). To use this option, ensure that admin boundaries are initially loaded. Refer to [Setting up boundaries](Manage-CAP-Alerts#setting-up-boundaries) section. 
+- Admin Boundary (area is picked from predefined boundaries). To use this option, ensure that admin boundaries are initially loaded. Refer to [Setting up boundaries](./Manage-CAP-Alerts#setting-up-boundaries) section. 
 
 ![Alert Area boundary](_static/images/cap/alert_area_boundary.png "Alert Area section")
 

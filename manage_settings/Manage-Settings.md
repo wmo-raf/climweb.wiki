@@ -1,6 +1,8 @@
+# Manage Settings
+
 All settings can be found at the settings menu on the left side-bar. *Scroll down if settings menu is not visible*. 
 
-![Settings explorer](_static/images/settings/settings_explorer.png "Settings explorer")
+![Settings explorer](../_static/images/settings/settings_explorer.png "Settings explorer")
 
 This section covers:
 - Managing Organisation Settings
@@ -13,30 +15,30 @@ This section covers:
 
 Organisation settings include the logo, country, address, contact information and social media address (Twitter, Facebook, Youtube and Instagram)
 
-![Organisation settings](_static/images/settings/settings_explorer.png "Organisation settings")
+![Organisation settings](../_static/images/settings/settings_explorer.png "Organisation settings")
 
 ## Managing Themes
 
 The CMS allows you to create/edit/delete a theme. You can also set a default theme which will be applied to all pages of the website. 
 
-![Themes](_static/images/settings/themes.png "Themes")
+![Themes](../_static/images/settings/themes.png "Themes")
 
 The theme configurations include theme name, theme colors, borders and shadows.
 
-![Theme Detail](_static/images/settings/theme_detail.png "Theme Detail")
+![Theme Detail](../_static/images/settings/theme_detail.png "Theme Detail")
 
 ## Managing Integrations
 
 The CMS supports integrations with 3rd party softwares including Recaptcha, YouTube API, Mailchimp, Mautic, Zoom and Google analytics.
 
-![Integrations](_static/images/settings/integrations.png "Integrations")
+![Integrations](../_static/images/settings/integrations.png "Integrations")
 
 ## Managing Languages
 
 Multiple languages can be configured inorder to allow translation of the website by users to their prefered language. A language prefix and name is required and default state to specify the primary language the website is published in.
 
-![Languages](_static/images/settings/manage_languages_explorer.png "Languages")
+![Languages](../_static/images/settings/manage_languages_explorer.png "Languages")
 
-![Languages](_static/images/settings/manage_languages.png "Languages")
+![Languages](../_static/images/settings/manage_languages.png "Languages")
 
 

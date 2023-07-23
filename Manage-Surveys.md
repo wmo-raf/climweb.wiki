@@ -1,3 +1,5 @@
+# Manage Surveys
+
 ## Using Surveys
 
 Surveys allow you to create a dynamic survey forms, create/modify survey structure, display and analyse survey results and save as PDF Document. With the survey editor it is possible to define conditional logic and answer validation for form fields.
