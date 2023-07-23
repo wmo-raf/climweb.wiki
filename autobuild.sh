@@ -5,4 +5,5 @@
 # watchmedo shell-command --debug-force-polling --patterns="*.rst" --ignore-pattern='_build/*' --recursive --command='make html; echo "Waiting for more changes..."'
 
 echo "Waiting for you to save the docs..."
-watchmedo shell-command --patterns="*.rst" --ignore-pattern='_build/*' --recursive --command='make html; echo "Waiting for more changes..."'
+
+watchmedo shell-command --patterns="*.rst" --ignore-pattern='_build/*' --recursive --command='workon nmhs-docs && make html; echo "Waiting for more changes..."'

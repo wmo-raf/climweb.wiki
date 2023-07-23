@@ -13,11 +13,11 @@ For package developer guide visit [Wagtail Mautic Developer Guide](https://githu
 
 Mautic Settings will be added to the Wagtail Admin Menu as below
 
-![Navigation in Wagtail admin](_static/mautic/locate_mautic_settings.png "Navigation in Wagtail admin")
+![Navigation in Wagtail admin](_static/images/mautic/locate_mautic_settings.png "Navigation in Wagtail admin")
 
 Add in the URL for your Mautic instance (including the https://) to the Mautic Url field.
 
-![Set Mautic Base Url](_static/mautic/base_url.png "Set Mautic Base Url")
+![Set Mautic Base Url](_static/images/mautic/base_url.png "Set Mautic Base Url")
 
 You can use two methods for authentication:
 
@@ -26,27 +26,27 @@ You can use two methods for authentication:
 
 
 #### OAth2
-![OAuth2](_static/mautic/oauth.png "OAuth2")
+![OAuth2](_static/images/mautic/oauth.png "OAuth2")
 
 #### Basic 
 
-![Basic](_static/mautic/basic.png "Basic")
+![Basic](_static/images/mautic/basic.png "Basic")
 
 ### Usage
 
 To create a subscription page based on mautic integration, navigate to `Pages` on the left side panel, select Pages and click on add a child page to the home page by hovering over the homepage.
 
-![Add child Page](_static/mautic/mautic_navigate.png "Add child Page")
+![Add child Page](_static/images/mautic/mautic_navigate.png "Add child Page")
 
-![Add child Page](_static/mautic/add_child_page.png "Add child Page")
+![Add child Page](_static/images/mautic/add_child_page.png "Add child Page")
 
 Select `Mautic mailing list subsrciption page` from the list. Note that, if this page was already created then this option will not appear as only one instance of this page is allowed.
 
-![Add mautic Page](_static/mautic/add_mautic_page.png "Add mautic Page")
+![Add mautic Page](_static/images/mautic/add_mautic_page.png "Add mautic Page")
 
 Fill in the form with necessary input. Example below. The Mautic form ID is retrieved from the subscription form created on Mautic's software. Refer to [Mautic User Guide](https://docs.mautic.org/en)
 
-![Mautic Page](_static/mautic/mautic_page.png "Mautic Page")
+![Mautic Page](_static/images/mautic/mautic_page.png "Mautic Page")
 
 Once the page is published, this page will render all fields created in Mautic.
 

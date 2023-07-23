@@ -1,12 +1,12 @@
 # NMHS Content Management System User Guide
 
-![CMS Kit](_static/home/cms_package_kit.jpg "CMS Kit")
+![CMS Kit](_static/images/home/cms_package_kit.jpg "CMS Kit")
 
 ## Introduction
 
 The **template Content Management System** is available for any NMHS wishing to upgrade its website. This initiative was developed as part of targeted support for African NMHSs in their digital transformation journey. The template was presented to technical experts from NMHSs during a [training in early warning communications](https://public.wmo.int/en/resources/meteoworld/building-capacity-africa-achieve-early-warnings-all).
 
-![Stepwise Approach](_static/home/stepwise_approach.jpg "Stepwise Approach")
+![Stepwise Approach](_static/images/home/stepwise_approach.jpg "Stepwise Approach")
 
 This new template offers:
 - a customisable and modern design
@@ -22,20 +22,20 @@ The CAP editor is expected to **increase the adoption of the Common Alerting Pro
 
 During the design and development phase, fundamental factors were taken into consideration to ensure the delivery of a Content Management System that would improve the efficiency of management. 
 
-![CMS Features](_static/home/features.jpg "CMS Features")
+![CMS Features](_static/images/home/features.jpg "CMS Features")
 
 It factored in:
 - Well **defined content structure** and pages management, 
 - **User-friendly interface** with a modern look and feel
 - Great **user experience and ease** in locating content
-- A **decentralized CMS architecture** was adopted to allow management of departmental sections by different user roles and allow for content moderation and publishing **workflows**. ![centralization](_static/home/centralization.jpg "centralization")
+- A **decentralized CMS architecture** was adopted to allow management of departmental sections by different user roles and allow for content moderation and publishing **workflows**. ![centralization](_static/images/home/centralization.jpg "centralization")
 
 
 ## Delivery and support
 
 For a smooth and efficient delivery of the CMS and customization of the website template to the NMHS, a step by step process will be adopted. The quality and interactivity of the website is first assessed followed by approaching and presenting the CMS and integrating feedback. Thereafter, willing/potential members for support are identified together with a focal point for coordination. The CMS is then installed and training on the configuration of CMS and customization of the website conducted. Additionally, learning materials, documentations and guides are provided alongside follow-up support in troubleshooting
 
-![CMS Support](_static/home/support.jpg "CMS Support")
+![CMS Support](_static/images/home/support.jpg "CMS Support")
 
 ## Core Components and Integrations
 -   **User friendly website Content Management System**

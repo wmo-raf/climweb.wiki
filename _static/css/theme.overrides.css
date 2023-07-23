@@ -1,0 +1,12 @@
+.bg-primary {
+    background-color: #282828 !important;
+  }
+
+a {
+    text-decoration: underline;
+    color: #282828;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 2px;
+    text-decoration-style: solid;
+    text-decoration-color: #3beccd;
+}
