@@ -12,7 +12,6 @@ Index
    :titlesonly:
 
    Home
-   Frequently-Asked-Questions
    Find-Your-Way-Around
    manage_pages/index
    manage_settings/index
@@ -21,6 +20,7 @@ Index
    Manage-City-Forecasts
    Manage-Mapviewer
    Mailing-Integrations
+   Frequently-Asked-Questions
    
    
 

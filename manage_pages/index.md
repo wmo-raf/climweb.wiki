@@ -13,6 +13,7 @@ Manage-Products
 Manage-Services
 Manage-News
 Manage-Publications
+Manage-Flex
 ```
 
 ## Creating new pages
