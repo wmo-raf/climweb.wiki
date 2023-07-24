@@ -3,8 +3,8 @@
 Welcome to NMHS CMS documentation
 ==================================
 
-Index
------
+NMHS CMS
+---------
 
 
 .. toctree::

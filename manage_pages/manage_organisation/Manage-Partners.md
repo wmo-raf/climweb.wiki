@@ -34,12 +34,15 @@ The Partners page contains the sections below:
 ![Partner page](../../_static/images/partners/partner_sections.png "Partner page")
 
 - **Banner Section** - this contains the banner image, title, subtitle and call to action button. If no banner image is provided then this section will not be displayed
+
     ![Banner Sections](../../_static/images/partners/banner_section.png "Banner Sections")
 
 - **Introduction Section** - this contains the introduction title, introduction image, introduction text and button.
+
     ![Introduction Sections](../../_static/images/partners/introduction_section.png "Introduction Sections")
 
 - **Partners Call to Action Section**
+
     ![Partner CTA Sections](../../_static/images/partners/partner_cta.png "Partner CTA Sections")
 
 >Note: All listed partners in step 1 will be displayed automatically on the partners page.

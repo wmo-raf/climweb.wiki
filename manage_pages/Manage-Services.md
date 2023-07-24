@@ -65,21 +65,27 @@ This will navigate to the list of pages under the home page including the servic
 ![Service Page Sections](../_static/images/services/service_page_sections.png "Service Page Sections")
 
 The sections of a service page include:
+
 - **Service Category** - selected from previously prepared service category in step 2.
 
 - **Banner Section** - this contains the banner image, title, subtitle and call to action button.
+
     ![Banner Sections](../_static/images/services/banner_section.png "Banner Sections")
 
 - **Introduction Section** - this contains the introduction title, introduction image, introduction text and button.
+
     ![Introduction Sections](../_static/images/services/introduction_section.png "Introduction Sections")
 
 - **What we do in this Service section** - entails the 'what we do' items and what we do button.
+
     ![What we do Sections](../_static/images/services/what_we_do_section.png "What we do Sections")
 
 - **Projects Section** - This contains a description of the projects linked to the service being edited. Please refer [Manage Projects](./Manage-Projects) to guide on creation of projects and linking them to services.
+
     ![Projects Sections](../_static/images/services/projects_section.png "Projects Sections")
 
 - **Feature Block Items** - this section allows addition of a series of alternating blocks containing an image, title, description and call to action button.
+
     ![Feature Block Sections](../_static/images/services/feature_block_section.png "Projects Sections")
 
 - **Youtube playlist** - this section enables selection of an existing youtube playlist with videos related to this service.

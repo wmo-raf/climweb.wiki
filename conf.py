@@ -29,7 +29,7 @@ html_theme_options = {
         "Developers|https://github.com/wmo-raf/nmhs-cms-init"
     ]),
     "logo":"images/logo.svg",
-    "logo_alt":"Wagtail",
+    "logo_alt":"NMHS",
     "logo_height":50,
     "logo_url":"/",
     "logo_width":110,
@@ -196,7 +196,7 @@ html_static_path = ["_static"]
 # Since we are implementing search with Algolia DocSearch, we do not need Sphinx to
 # generate its own index. It might not hurt to keep the Sphinx index, but it
 # could potentially speed up the build process.
-html_use_index = False
+html_use_index = True
 
 # If true, the index is split into individual pages for each letter.
 # html_split_index = False
@@ -223,21 +223,32 @@ htmlhelp_basename = "NMHSCMSdoc"
 
 # -- Options for LaTeX output ---------------------------------------------
 
-latex_elements = {
+# latex_elements = {
     # The paper size ('letterpaper' or 'a4paper').
-    # 'papersize': 'letterpaper',
+    # 'papersize': 'a4paper',
     # The font size ('10pt', '11pt' or '12pt').
-    # 'pointsize': '10pt',
+    # 'pointsize': '11pt',
     # Additional stuff for the LaTeX preamble.
     # 'preamble': '',
-}
+    # 'preamble': r'''
+    #     \input{/Users/grace/Projects/WMO/nmhs-cms.wiki/cover.tex}
+    # ''',
+    # "maketitle": "\\input{_static/cover.tex}"
+# }
+    
+
 
 # Grouping the document tree into LaTeX files. List of tuples
 # (source start file, target name, title,
 #  author, documentclass [howto, manual, or own class]).
 latex_documents = [
-    ("index", "NMHS_CMS.tex", "NMHS CMS Documentation","WMO", "manual"),
+    ("index", "NMHS_CMS.tex", "NMHS CMS Documentation","ORGANISATION", "manual"),
 ]
+
+# with open('./cover.tex', 'r') as cover_page_file:
+#     custom_tex = cover_page_file.read()
+
+# latex_elements['preamble'] = custom_tex
 
 # The name of an image file (relative to this directory) to place at the top of
 # the title page.
@@ -263,7 +274,7 @@ latex_documents = [
 
 # One entry per manual page. List of tuples
 # (source start file, name, description, authors, manual section).
-man_pages = [("index", "NMHS CMS", "NMHS CMS Documentation", ["WMO"], 1)]
+man_pages = [("index", "NMHS CMS", "NMHS CMS Documentation", ["ORGANISATION"], 1)]
 
 # If true, show URL addresses after external links.
 # man_show_urls = False
