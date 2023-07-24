@@ -236,7 +236,7 @@ latex_elements = {
 # (source start file, target name, title,
 #  author, documentclass [howto, manual, or own class]).
 latex_documents = [
-    ("index", "NMHS_CMS.tex", "NMHS CMS Documentation", "manual"),
+    ("index", "NMHS_CMS.tex", "NMHS CMS Documentation","WMO", "manual"),
 ]
 
 # The name of an image file (relative to this directory) to place at the top of
