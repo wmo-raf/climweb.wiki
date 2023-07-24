@@ -110,7 +110,7 @@ Circle/Circles (circle), Area Geocode/Geocodes (geocode), Altitude
 
 
 The Alert area input accepts 4 options:
-- Admin Boundary (area is picked from predefined boundaries). To use this option, ensure that admin boundaries are initially loaded. Refer to [Setting up boundaries](./Manage-CAP-Alerts#setting-up-boundaries) section. 
+- Admin Boundary (area is picked from predefined boundaries). To use this option, ensure that admin boundaries are initially loaded. Refer to [Setting up boundaries](#setting-up-boundaries) section. 
 
 ![Alert Area boundary](_static/images/cap/alert_area_boundary.png "Alert Area section")
 

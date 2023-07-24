@@ -1,4 +1,4 @@
-# Manage Services
+# Services
 
 ## Creation of Services
 

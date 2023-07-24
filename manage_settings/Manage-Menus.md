@@ -1,4 +1,4 @@
-# Manage Menus
+# Menus
 
 ## Managing Top Navigation
 

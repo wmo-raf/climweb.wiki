@@ -1,4 +1,4 @@
-# Manage About Page
+# About Page
 
 ## Create an About Page
 

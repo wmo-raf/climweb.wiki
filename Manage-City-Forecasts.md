@@ -1,4 +1,4 @@
-# Manage City Forecasts
+# City Forecasts
 
 ![Preview Home](_static/images/city_forecasts/preview_home.png "Preview Home")
 

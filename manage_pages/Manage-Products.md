@@ -1,4 +1,4 @@
-# Manage Products
+# Products
 
 The creation of products follows the steps below:
 

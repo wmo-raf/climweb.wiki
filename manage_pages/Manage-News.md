@@ -1,4 +1,4 @@
-# Manage News
+# News
 
 ## Creation of news
 

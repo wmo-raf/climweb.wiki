@@ -16,16 +16,11 @@ Index
    Find-Your-Way-Around
    manage_pages/index
    manage_settings/index
+   manage_content_assets/index
    Manage-CAP-Alerts
    Manage-City-Forecasts
-   Manage-Layers
-   Manage-Surveys
-   Manage-Collections
-   Manage-Documents
-   Manage-Forms
+   Manage-Mapviewer
    Mailing-Integrations
-   Manage-Images
-   Manage-Snippets
    
    
 

@@ -1,14 +1,19 @@
-# Manage Organisation Pages
+# Organisation Pages
 
 ![Organisation page](../../_static/images/organisation/organisation_preview.png "Organisation page")
 
 The Organisational Index page lists the pages below:
 
-1. [About](./Manage-About)
-2. [Partners](./Manage-Partners)
-3. [Projects](./Manage-Projects)
-4. [Tenders & Consultancies](./Manage-Tenders)
-5. [Vacancies](./Manage-Vacancies)
+```{toctree}
+---
+maxdepth: 1
+---
+Manage-About
+Manage-Partners
+Manage-Projects
+Manage-Tenders
+Manage-Vacancies
+```
 
 ---
 

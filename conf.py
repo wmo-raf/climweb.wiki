@@ -22,13 +22,13 @@ html_theme = 'sphinx_wagtail_theme'
 
 html_theme_options = {
     "project_name": "CMS Documentation",
-    "github_url": "",
+    "github_url": "https://github.com/wmo-raf/nmhs-cms/wiki/",
     "footer_links":",".join([]),
     "logo":"images/logo.svg",
     "logo_alt":"Wagtail",
     "logo_height":50,
     "logo_url":"/",
-    "logo_width":150,
+    "logo_width":110,
 }
 
 html_css_files = ["css/theme.overrides.css"]

@@ -1,4 +1,4 @@
-# Manage Pages
+# Pages
 
 ![Creating pages](../_static/images/pages/page_hierarchy.png "Creating pages")
 
@@ -6,7 +6,7 @@ The section below gives an overall guide on the concept of a page and managing p
 
 ```{toctree}
 ---
-maxdepth: 1
+maxdepth: 2
 ---
 manage_organisation/Manage-Organisation
 Manage-Products

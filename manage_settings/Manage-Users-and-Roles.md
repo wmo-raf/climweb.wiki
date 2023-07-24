@@ -1,4 +1,4 @@
-# Manage Users & Roles
+# Users & Roles
 
 ## Manage Users
 The CMS allows several users to manage content in the admin interface. These users have roles, which determine the access rights they can exercise.

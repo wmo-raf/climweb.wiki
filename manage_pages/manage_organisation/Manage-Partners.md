@@ -1,4 +1,4 @@
-# Manage Partners Page
+# Partners Page
 
 The steps to create a partners page are:
 

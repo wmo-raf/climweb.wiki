@@ -1,1 +1,1 @@
-# Manage Projects
+# Projects

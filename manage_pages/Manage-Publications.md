@@ -1,4 +1,4 @@
-# Manage Publications
+# Publications
 
 ## Creation of Publications
 
