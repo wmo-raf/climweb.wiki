@@ -45,4 +45,6 @@ The Partners page contains the sections below:
 
     ![Partner CTA Sections](../../_static/images/partners/partner_cta.png "Partner CTA Sections")
 
+
+
 >Note: All listed partners in step 1 will be displayed automatically on the partners page.

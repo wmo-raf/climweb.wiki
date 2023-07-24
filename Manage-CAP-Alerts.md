@@ -115,12 +115,15 @@ The Alert area input accepts 4 options:
 ![Alert Area boundary](_static/images/cap/alert_area_boundary.png "Alert Area section")
 
 - Polygon (drawing a polygon)
+
 ![Alert Area polygon](_static/images/cap/alert_area_polygon.png "Alert Area section")
 
 - Circle (drawing a circle which specifies the latitude, longitude and radius)
+
 ![Alert Area circle](_static/images/cap/alert_area_circle.png "Alert Area section")
 
 - Geocode (specifying area geocode name and value). Using this option presumes knowleged of the coding system
+
 ![Alert Area geocode](_static/images/cap/alert_area_geocode.png "Alert Area section")
 
 ### D. Alert Resource
@@ -149,9 +152,11 @@ URI (uri), Dereferenced URI (derefUri) and Digest (digest)**
 
 The Alert area input accepts 4 options:
 - File resource (takes in a file and description)
+
 ![Alert Resource](_static/images/cap/alert_resource_file.png "Alert Resource section")
 
 - External resource
+
 ![Alert Resource](_static/images/cap/alert_resource_external.png "Alert Resource section")
 
 
