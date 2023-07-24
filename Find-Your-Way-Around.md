@@ -22,7 +22,6 @@ The Dashboard is the main hub of the website. From the dashboard, you can access
 
 The following are some of the tools that you can find within the Dashboard:
 
-
 ### The Dashboard Panels
 
 The dashboard panels provide you with an overview of the various states of your pages.
