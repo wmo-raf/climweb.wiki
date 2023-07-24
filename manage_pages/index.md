@@ -8,13 +8,10 @@ The section below gives an overall guide on the concept of a page and managing p
 ---
 maxdepth: 1
 ---
-Manage-About
-Manage-News
-Manage-Organisation
-Manage-Partners
+manage_organisation/Manage-Organisation
 Manage-Products
 Manage-Services
-Manage-Projects
+Manage-News
 Manage-Publications
 ```
 
